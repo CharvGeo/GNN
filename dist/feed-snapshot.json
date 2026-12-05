@@ -64,11 +64,17 @@
           "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/shutterstock_2750564317-scaled-1.jpg"
         }
       ],
-      "checkedAt": "2026-12-04T23:29:14.740118+00:00"
+      "checkedAt": "2026-12-05T04:41:50.795420+00:00"
     },
     {
       "id": "naftemporiki",
       "items": [
+        {
+          "title": "Εορτολόγιο: Γιορτή μεγάλης μορφή του Ορθόδοξου μοναχισμού – Ποιοι γιορτάζουν Σάββατο, 5 Δεκεμβρίου ",
+          "url": "https://www.naftemporiki.gr/society/2198647/eortologio-giorti-megalis-morfi-toy-orthodoxoy-monachismoy-poioi-giortazoyn-savvato-5-dekemvrioy/?utm_source=rss&utm_medium=rss&utm_campaign=eortologio-giorti-megalis-morfi-toy-orthodoxoy-monachismoy-poioi-giortazoyn-savvato-5-dekemvrioy",
+          "publishedAt": "2026-12-05T03:00:52+00:00",
+          "thumbnail": ""
+        },
         {
           "title": "Όταν έρθει «Το Γεγονός»… Oι δισεκατομμυριούχοι έχουν ήδη κλείσει θέση στο «υπόγειο»",
           "url": "https://www.naftemporiki.gr/kosmos/2198845/otan-erthei-to-gegonos-oi-disekatommyrioychoi-echoyn-idi-kleisei-thesi-sto-ypogeio/?utm_source=rss&utm_medium=rss&utm_campaign=otan-erthei-to-gegonos-oi-disekatommyrioychoi-echoyn-idi-kleisei-thesi-sto-ypogeio",
@@ -122,81 +128,75 @@
           "url": "https://www.naftemporiki.gr/finance/world/2198830/nvidia-anevainoyn-ta-stoichimata-neas-apochorisis-toy-choyangk/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-anevainoyn-ta-stoichimata-neas-apochorisis-toy-choyangk",
           "publishedAt": "2026-12-04T20:37:00+00:00",
           "thumbnail": ""
-        },
-        {
-          "title": "Συνελήφθη 50χρονος στην Καλλιθέα για φοροδιαφυγή 680.000 ευρώ",
-          "url": "https://www.naftemporiki.gr/society/2198828/synelifthi-50chronos-stin-kallithea-gia-forodiafygi-680-000-eyro/?utm_source=rss&utm_medium=rss&utm_campaign=synelifthi-50chronos-stin-kallithea-gia-forodiafygi-680-000-eyro",
-          "publishedAt": "2026-12-04T20:19:36+00:00",
-          "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-04T23:29:15.236632+00:00"
+      "checkedAt": "2026-12-05T04:41:51.286344+00:00"
     },
     {
       "id": "ert",
       "items": [
         {
-          "title": "Πακιστάν: Ένοπλοι κρατούν ομήρους μετά από επίθεση σε μεταλλευτικό έργο – Ανάμεσά τους και ξένοι υπήκοοι",
-          "url": "https://www.ertnews.gr/eidiseis/pakistan-enoploi-kratoun-omirous-meta-apo-epithesi-se-metalleytiko-ergo-anamesa-tous-kai-ksenoi-ypikooi/",
-          "publishedAt": "2026-12-04T23:21:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/enoploi-pakistan.jpg"
+          "title": "Υεμένη: Μπαράζ αεροπορικών επιδρομών κατά θέσεων των Χούθι στην επαρχία Ταΐζ",
+          "url": "https://www.ertnews.gr/eidiseis/yemeni-mparaz-aeroporikon-epidromon-kata-theseon-ton-xouthi-stin-eparxia-taiz/",
+          "publishedAt": "2026-12-05T04:28:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap24208067126335-768x512-1-1-1.jpg"
         },
         {
-          "title": "Μπαρτζώκας: «Όταν βρίσκεσαι στο επίπεδο που είμαστε εμείς, δεν πρέπει να υποτιμάς κανέναν αντίπαλο»",
-          "url": "https://www.ertnews.gr/athlitismos/mpartzokas-otan-vriskesai-sto-epipedo-pou-eimaste-emeis-den-prepei-na-ypotimas-kanenan-antipalo/",
-          "publishedAt": "2026-12-04T23:14:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/bartzokas-1024x576-1.jpg"
+          "title": "CENTCOM για συντριβή F-16: «Η ακριβής αιτία του συμβάντος ερευνάται, ο πιλότος παραμένει σε καλή κατάσταση»",
+          "url": "https://www.ertnews.gr/eidiseis/centcom-gia-syntrivi-f-16-i-akrivis-aitia-tou-symvantos-ereynatai-o-pilotos-paramenei-se-kali-katastasi/",
+          "publishedAt": "2026-12-05T04:11:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/aeroskafos-f-35-768x512-1.jpg"
         },
         {
-          "title": "Σαουδική Αραβία: Αναχαιτίστηκε βαλλιστικός πύραυλος των Χούθι με κατεύθυνση το Ριάντ",
-          "url": "https://www.ertnews.gr/eidiseis/saoudiki-aravia-anaxaitistike-vallistikos-pyraylos-ton-xouthi-me-kateythynsi-to-riant/",
-          "publishedAt": "2026-12-04T23:04:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/piravlos.jpg"
+          "title": "Κλειστές οι έξοδοι της Αττικής Οδού προς Λαμία στον κόμβο Μεταμόρφωσης έως τη Δευτέρα",
+          "url": "https://www.ertnews.gr/eidiseis/kleistes-oi-eksodoi-tis-attikis-odou-pros-lamia-ston-komvo-metamorfosis-eos-ti-deytera/",
+          "publishedAt": "2026-12-05T03:54:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/attiki.jpg"
         },
         {
-          "title": "Πιερρακάκης: Έχω μεγάλη πίστη στη Γαλλία –  Πιστεύω ότι ο προϋπολογισμός της θα εγκριθεί",
-          "url": "https://www.ertnews.gr/eidiseis/pierrakakis-exo-megali-pisti-sti-gallia-pisteyo-oti-o-proypologismos-tis-tha-egkrithei/",
-          "publishedAt": "2026-12-04T22:57:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/5479215-scaled.jpg"
+          "title": "Πακιστάν: Σε εξέλιξη επιχείρηση απελευθέρωσης των ομήρων στις εγκαταστάσεις του μεταλλείου Ρέκο Ντικ",
+          "url": "https://www.ertnews.gr/eidiseis/pakistan-se-ekseliksi-epixeirisi-apeleytherosis-ton-omiron-stis-egkatastaseis-tou-metalleiou-reko-ntik/",
+          "publishedAt": "2026-12-05T03:37:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/meevsd2s.jpg"
         },
         {
-          "title": "Ο Πλατινί ζητάει αποζημίωση 50 εκατ. ευρώ από την FIFA για τον αποκλεισμό του το 2015",
-          "url": "https://www.ertnews.gr/athlitismos/o-platini-zitaei-apozimiosi-50-ekat-eyro-apo-tin-fifa-gia-ton-apokleismo-tou-to-2015/",
-          "publishedAt": "2026-12-04T22:46:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/08/platini1-768x432-1.jpg"
+          "title": "Ο «χάρτης» των πληρωμών από e-ΕΦΚΑ και ΔΥΠΑ από 7 έως 11 Δεκεμβρίου",
+          "url": "https://www.ertnews.gr/eidiseis/o-xartis-ton-pliromon-apo-e-efka-kai-dypa-apo-7-eos-11-dekemvriou/",
+          "publishedAt": "2026-12-05T03:20:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/10/epidoma-lefta-768x444-1.jpg"
         },
         {
-          "title": "ΗΠΑ: Πυροβολισμός από πράκτορα της ICE στο Σαν Αντόνιο – Ένα άτομο τραυματίστηκε και μεταφέρθηκε στο νοσοκομείο",
-          "url": "https://www.ertnews.gr/eidiseis/ipa-pyrovolismos-apo-praktora-tis-ice-sto-san-antonio-ena-atomo-traymatistike-kai-metaferthike-sto-nosokomeio/",
-          "publishedAt": "2026-12-04T22:33:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/000-d4hr8nq-768x512-1.jpg"
+          "title": "Εορτολόγιο: Ποιοι γιορτάζουν σήμερα 5 Δεκεμβρίου",
+          "url": "https://www.ertnews.gr/eidiseis/eortologio-poioi-giortazoun-simera-5-dekemvriou-3/",
+          "publishedAt": "2026-12-05T03:03:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/tiram.jpg"
         },
         {
-          "title": "ΗΠΑ: Ο Τραμπ απένειμε χάρη στην Μπίλι Χόλιντεϊ 70 χρόνια μετά τον θάνατό της",
-          "url": "https://www.ertnews.gr/eidiseis/ipa-o-tramp-apeneime-xari-stin-mpili-xolintei-70-xronia-meta-ton-thanato-tis/",
-          "publishedAt": "2026-12-04T22:24:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/billie-holiday-scaled.jpg"
+          "title": "ΗΠΑ: Αναφορές ότι το F-16 που συνετρίβη κοντά στα Στενά του Ορμούζ χτυπήθηκε από πύραυλο εδάφους-αέρος",
+          "url": "https://www.ertnews.gr/eidiseis/ipa-anafores-oti-to-f-16-pou-synetrivi-konta-sta-stena-tou-ormouz-xtypithike-apo-pyraylo-edafous-aeros/",
+          "publishedAt": "2026-12-05T02:55:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/f16.jpg"
         },
         {
-          "title": "ΕΕ: Νέες κυρώσεις σε βάρος της Ρωσίας ενέκρινε το Ευρωπαϊκό Συμβούλιο",
-          "url": "https://www.ertnews.gr/eidiseis/ee-nees-kyroseis-se-varos-tis-rosias-enekrine-to-eyropaiko-symvoulio/",
-          "publishedAt": "2026-12-04T22:15:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/european-union-rosia.jpg"
+          "title": "Κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων: Σε εξέλιξη η ψηφιακή ιχνηλάτηση – Τα τρία κρίσιμα ερωτήματα",
+          "url": "https://www.ertnews.gr/eidiseis/kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-se-ekseliksi-i-psifiaki-ixnilatisi-ta-tria-krisima-erotimata/",
+          "publishedAt": "2026-12-05T02:38:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/unsplash.jpg"
         },
         {
-          "title": "ΗΠΑ: Χάκερ που συνδέονται με την Κίνα ευθύνονται για τις κυβερνοεπιθέσεις σε πληροφοριακά συστήματα της αμερικανικής κυβέρνησης",
-          "url": "https://www.ertnews.gr/eidiseis/ipa-xaker-pou-syndeontai-me-tin-kina-eythynontai-gia-tis-kyvernoepitheseis-se-pliroforiaka-systimata-tis-amerikanikis-kyvernisis/",
-          "publishedAt": "2026-12-04T22:07:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2024/11/cyber0crime555-768x432-1.jpg"
+          "title": "Καιρός: Προ των πυλών νέα ψυχρή εισβολή με ισχυρό παγετό και χιονοπτώσεις την Κυριακή – Πού θα χιονίσει στην Αττική",
+          "url": "https://www.ertnews.gr/eidiseis/kairos-pro-ton-pylon-nea-psyxri-eisvoli-me-isxyro-pageto-kai-xionoptoseis-tin-kyriaki-pou-tha-xionisei-stin-attiki/",
+          "publishedAt": "2026-12-05T02:20:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/hionia-2.jpg"
         },
         {
-          "title": "Αμερικανικό Ελληνικό Ινστιτούτο: Μεταφέρουμε το μήνυμα της ταύτισης συμφερόντων των ΗΠΑ με Ελλάδα και Κύπρο ",
-          "url": "https://www.ertnews.gr/eidiseis/amerikaniko-elliniko-institouto-metaferoume-to-minyma-tis-taytisis-symferonton-ton-ipa-me-ellada-kai-kypro/",
-          "publishedAt": "2026-12-04T21:50:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/w04-2321181796418741856.jpg"
+          "title": "Κίνα: Τουλάχιστον 26 νεκροί από πυρκαγιά σε σήραγγα αυτοκινητοδρόμου",
+          "url": "https://www.ertnews.gr/eidiseis/kina-toulaxiston-26-nekroi-apo-pyrkagia-se-siragga-aytokinitodromou/",
+          "publishedAt": "2026-12-05T02:02:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/china.jpg"
         }
       ],
-      "checkedAt": "2026-12-04T23:29:16.266487+00:00"
+      "checkedAt": "2026-12-05T04:41:52.369948+00:00"
     },
     {
       "id": "olympia",
@@ -262,11 +262,17 @@
           "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-04T23:29:17.025960+00:00"
+      "checkedAt": "2026-12-05T04:41:53.134437+00:00"
     },
     {
       "id": "onsports",
       "items": [
+        {
+          "title": "Παρί: Εξετάζει την περίπτωση του Ροντρίγκ Μπομπουά",
+          "url": "https://www.onsports.gr/basket/euroleague/story/880381/pari-eksetazei-tin-periptosi-tou-rontrigk-bompoua",
+          "publishedAt": "2026-12-05T00:27:13+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/04/6acd76d5-4095730.jpg?t=tGfxJsdykg9PixJL0zsgmw"
+        },
         {
           "title": "Μπολόνια - Ρόμα 1-0: Πρώτη εκτός έδρας ήττα στη Serie A για την ομάδα του Γκασπερίνι",
           "url": "https://www.onsports.gr/podosfairo/story/880410/bolonia-roma-1-0-proti-ektos-edras-itta-sti-serie-a-gia-tin-omada-tou-gasperini",
@@ -320,16 +326,10 @@
           "url": "https://www.onsports.gr/podosfairo/superleague/story/880361/allakse-i-ora-tou-levadeiakos-asteras-aktor",
           "publishedAt": "2026-12-04T21:30:00+00:00",
           "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/04/4e2df6c2-5418707.jpg?t=NqrkXvAoxtHrW6okWCOkkg"
-        },
-        {
-          "title": "Μπαρτζώκας: «Οι απλές νίκες δίνουν τίτλους»",
-          "url": "https://www.onsports.gr/basket/euroleague/story/880403/bartzokas-oi-aples-nikes-dinoun-titlous",
-          "publishedAt": "2026-12-04T21:24:50+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/04/4689d638-5480089.jpg?t=7umyZQDyqr1uDyUt9i_c5A"
         }
       ],
-      "checkedAt": "2026-12-04T23:29:17.282074+00:00"
+      "checkedAt": "2026-12-05T04:41:53.379908+00:00"
     }
   ],
-  "savedAt": "2026-12-04T23:29:17.282092+00:00"
+  "savedAt": "2026-12-05T04:41:53.379920+00:00"
 }
