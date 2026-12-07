@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "editorial_focus": "Greece-Turkey 6th round of Political Dialogue in Ankara alongside the Greece-Bahrain Manama Declaration at the UN on Freedom of Navigation, and Greece as an investment and energy hub with 2.3% growth outlook at Capital Link and Hellenic Horizons 2026.",
+  "prompts": [
+    {
+      "file": "dist/assets/2026-12-07/aegean-dialogue-maritime.jpg",
+      "slug": "dialogos-agkyra-diakiryxi-manama-thalassia-kyriarxia",
+      "prompt": "Hellenic Navy frigate HS Limnos (F-451) patrolling the Aegean Sea",
+      "aspect_ratio": "16:9",
+      "source": "Wikimedia Commons (File:HS Limnos F451.jpg, CC BY 2.0, cropped to 1672x941)"
+    },
+    {
+      "file": "dist/assets/2026-12-07/greece-energy-investment-hub.jpg",
+      "slug": "ellada-ependytikos-energeiakos-komvos-anaptyxi-kai-paragogi",
+      "prompt": "Commercial maritime container and energy vessel operations at the Port of Piraeus, Greece",
+      "aspect_ratio": "16:9",
+      "source": "Wikimedia Commons (File:Container port of Piraeus 2026.jpg, CC BY-SA 4.0, cropped to 1672x941)"
+    }
+  ]
+}
