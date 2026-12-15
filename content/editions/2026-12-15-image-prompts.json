@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "editorial_focus": "Appeals court bombshell in the Predator/wiretapping trial (Tal Dilian testimony on EYP and summons of Kontoleon & Dimitriadis) and Antonis Samaras's landmark political intervention at Gennadius Library.",
+  "prompts": [
+    {
+      "file": "dist/assets/2026-12-15/wiretapping-silhouette-listening.jpg",
+      "slug": "ypoklopes-predator-martyria-ntilian-klisi-kontoleonta-dimitriadi",
+      "prompt": "Minimalist dramatic editorial illustration in the style of a dark silhouette profile wearing monitoring headphones with microphone boom and hand near ear against a warm glowing amber and golden-ochre gradient backlit background, 16:9",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "file": "dist/assets/2026-12-15/samaras-gennadeios-speech.jpg",
+      "slug": "paremvasi-antoni-samara-statherotita-choris-logodosia-ektropi",
+      "prompt": "Uploaded photograph of former Prime Minister Antonis Samaras speaking at the podium against a dark burgundy curtain backdrop, seamlessly framed in 16:9 editorial widescreen",
+      "aspect_ratio": "16:9",
+      "source": "User uploaded photograph framed to 1672x941"
+    }
+  ]
+}
