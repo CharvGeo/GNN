@@ -4,6 +4,24 @@
       "id": "kathimerini",
       "items": [
         {
+          "title": "Εορτολόγιο: Ποιοι γιορτάζουν σήμερα 20 Δεκεμβρίου",
+          "url": "https://www.kathimerini.gr/eortologio/564628555/eortologio-poioi-giortazoyn-simera-20-dekemvrioy/",
+          "publishedAt": "2026-12-19T22:00:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/20.___1_1920_1080.jpg"
+        },
+        {
+          "title": "Εορταστικό ωράριο: Πώς θα λειτουργήσουν τα καταστήματα την Κυριακή",
+          "url": "https://www.kathimerini.gr/society/564666898/eortastiko-orario-pos-tha-leitoyrgisoyn-ta-katastimata-tin-kyriaki/",
+          "publishedAt": "2026-12-19T21:57:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/4965636-scaled-1.jpg"
+        },
+        {
+          "title": "Η Σερβία ζητά διεθνή συνδρομή στην έρευνα για τις φονικές εκρήξεις",
+          "url": "https://www.kathimerini.gr/world/564666886/i-servia-zita-diethni-syndromi-stin-ereyna-gia-tis-fonikes-ekrixeis/",
+          "publishedAt": "2026-12-19T21:44:39+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/2026-12-12T141610Z_2011314774_RC276PAQ9IWI_RTRMADP_3_SERBIA-BLAST-660x370-1.jpg"
+        },
+        {
           "title": "Νεαρός εισέβαλε στη Βίλα Αλμπάνι και προκάλεσε ζημιές άνω των 11 εκατ. ευρώ σε έργα τέχνης",
           "url": "https://www.kathimerini.gr/world/564666877/nearos-eisevale-sti-vila-almpani-kai-prokalese-zimies-ano-ton-11-ekat-eyro-se-erga-technis/",
           "publishedAt": "2026-12-19T21:33:04+00:00",
@@ -44,31 +62,19 @@
           "url": "https://www.kathimerini.gr/athletics/564666844/asteras-paok-1-2-ta-eykola-dyskola-ekane-o-dikefalos-toy-vorra-stin-tripoli/",
           "publishedAt": "2026-12-19T20:20:14+00:00",
           "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/w19-213628dfsdfsdfsdfdfdfdf.jpg"
-        },
-        {
-          "title": "Στο μικροσκόπιο οι συνθήκες του θανατηφόρου τροχαίου στη Λάρισα",
-          "url": "https://www.kathimerini.gr/society/564666847/to-senario-gia-to-thanatiforo-trochaio-sti-larisa/",
-          "publishedAt": "2026-12-19T20:13:48+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/troxaio-larisa.jpg"
-        },
-        {
-          "title": "Το Grok θα αγοράζει και θα πουλά μετοχές χωρίς ανθρώπινη έγκριση",
-          "url": "https://www.kathimerini.gr/world/564664957/to-grok-tha-agorazei-kai-tha-poyla-metoches-choris-anthropini-egkrisi/",
-          "publishedAt": "2026-12-19T20:07:14+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/AP20352609850723-1.jpg"
-        },
-        {
-          "title": "Χριστουγεννιάτικος εφιάλτης",
-          "url": "https://www.kathimerini.gr/athletics/564665404/christoygenniatikos-efialtis-k/",
-          "publishedAt": "2026-12-19T19:53:11+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/mu3.jpg"
         }
       ],
-      "checkedAt": "2026-12-19T21:45:26.684664+00:00"
+      "checkedAt": "2026-12-20T00:09:53.168194+00:00"
     },
     {
       "id": "naftemporiki",
       "items": [
+        {
+          "title": "Ισραήλ: Επεισόδια στις διαδηλώσεις υποστηρικτών του Νετανιάχου κατά της κυβέρνησης Άιζενκοτ",
+          "url": "https://www.naftemporiki.gr/kosmos/2205590/israil-epeisodia-stis-diadiloseis-ypostirikton-toy-netaniachoy-kata-tis-kyvernisis-aizenkot/?utm_source=rss&utm_medium=rss&utm_campaign=israil-epeisodia-stis-diadiloseis-ypostirikton-toy-netaniachoy-kata-tis-kyvernisis-aizenkot",
+          "publishedAt": "2026-12-19T22:00:13+00:00",
+          "thumbnail": ""
+        },
         {
           "title": "Σερβία: Διεθνής έρευνα για τις φονικές εκρήξεις – Ρώσους κατασκόπους «βλέπουν» οι ΗΠΑ",
           "url": "https://www.naftemporiki.gr/kosmos/2205589/servia-diethnis-ereyna-gia-tis-fonikes-ekrixeis-rosoys-kataskopoys-vlepoyn-oi-ipa/?utm_source=rss&utm_medium=rss&utm_campaign=servia-diethnis-ereyna-gia-tis-fonikes-ekrixeis-rosoys-kataskopoys-vlepoyn-oi-ipa",
@@ -122,85 +128,85 @@
           "url": "https://www.naftemporiki.gr/sports/2205575/o-paok-pire-ayto-poy-ithele-stin-tripoli-choris-na-apofygei-to-thriler/?utm_source=rss&utm_medium=rss&utm_campaign=o-paok-pire-ayto-poy-ithele-stin-tripoli-choris-na-apofygei-to-thriler",
           "publishedAt": "2026-12-19T19:41:52+00:00",
           "thumbnail": ""
-        },
-        {
-          "title": "Βρετανία: Γάτα βρέθηκε έξι μήνες μετά την εξαφάνισή της 60 χλμ. μακριά από το σπίτι της",
-          "url": "https://www.naftemporiki.gr/kosmos/2205573/vretania-gata-vrethike-exi-mines-meta-tin-exafanisi-tis-60-chlm-makria-apo-to-spiti-tis/?utm_source=rss&utm_medium=rss&utm_campaign=vretania-gata-vrethike-exi-mines-meta-tin-exafanisi-tis-60-chlm-makria-apo-to-spiti-tis",
-          "publishedAt": "2026-12-19T19:28:08+00:00",
-          "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-19T21:45:27.275884+00:00"
+      "checkedAt": "2026-12-20T00:09:53.854050+00:00"
     },
     {
       "id": "ert",
       "items": [
         {
+          "title": "ΗΠΑ: Νέο πλήγμα σε πλεούμενο που φερόταν να διακινεί ναρκωτικά στον Ειρηνικό – Τρεις επιζώντες",
+          "url": "https://www.ertnews.gr/eidiseis/ipa-neo-pligma-se-pleoumeno-pou-ferotan-na-diakinei-narkotika-ston-eiriniko-treis-epizontes/",
+          "publishedAt": "2026-12-19T23:52:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/southcom.jpg"
+        },
+        {
+          "title": "La Liga: Ασταμάτητη η Μπαρτσελόνα, έφτασε τις 17 νίκες σε 18 αγώνες με τριάρα στη Σοσιεδάδ",
+          "url": "https://www.ertnews.gr/athlitismos/la-liga-astamatiti-i-mpartselona-eftase-tis-17-nikes-se-18-agones-me-triara-sti-sosiedad/",
+          "publishedAt": "2026-12-19T23:34:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/w20-0070713464892.jpg"
+        },
+        {
+          "title": "Δαμασκός και Κατμαντού ζητούν λογοδοσία από το Ισραήλ για τον θάνατο τεσσάρων κυανόκρανων του ΟΗΕ",
+          "url": "https://www.ertnews.gr/eidiseis/damaskos-kai-katmantou-zitoun-logodosia-apo-to-israil-gia-ton-thanato-tessaron-kyanokranon-tou-oie/",
+          "publishedAt": "2026-12-19T23:17:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap22066523331548-768x464-1.jpg"
+        },
+        {
+          "title": "Serie A: Η Γιουβέντους έκανε επίδειξη δύναμης απέναντι στη Ρόμα με 3-0 και πλησίασε την πρώτη τετράδα",
+          "url": "https://www.ertnews.gr/athlitismos/serie-a-i-giouventous-ekane-epideiksi-dynamis-apenanti-sti-roma-me-3-0-kai-plisiase-tin-proti-tetrada/",
+          "publishedAt": "2026-12-19T23:00:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/w20-0021713464916.jpg"
+        },
+        {
+          "title": "Μελάνια Τραμπ κατά Ρεπουμπλικανού βουλευτή: Απαιτεί δημόσια συγγνώμη για υπαινιγμούς περί αποκαλύψεων στα αρχεία Έπστιν",
+          "url": "https://www.ertnews.gr/eidiseis/melania-tramp-kata-repoumplikanou-vouleyti-apaitei-dimosia-syggnomi-gia-ypainigmous-peri-apokalypseon-sta-arxeia-epstin/",
+          "publishedAt": "2026-12-19T22:48:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/melania-trump-768x512-1.jpg"
+        },
+        {
+          "title": "Θεσσαλονίκη: Νεκρή ηλικιωμένη μετά από φωτιά σε διαμέρισμα στην Άνω Πόλη",
+          "url": "https://www.ertnews.gr/eidiseis/thessaloniki-nekri-ilikiomeni-meta-apo-fotia-se-diamerisma-stin-ano-poli/",
+          "publishedAt": "2026-12-19T22:32:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/pyrosvestiki.jpg"
+        },
+        {
+          "title": "Ισραήλ: Χιλιάδες υποστηρικτές του Νετανιάχου διαδηλώνουν κατά της κυβέρνησης Άιζενκοτ – Επεισόδια με έξι τραυματίες αστυνομικούς",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/israil-xiliades-ypostiriktes-tou-netaniaxou-diadilonoun-kata-tis-kyvernisis-aizenkot-epeisodia-me-eksi-traymaties-astynomikous/",
+          "publishedAt": "2026-12-19T22:15:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26353781663926-scaled.jpg"
+        },
+        {
+          "title": "Σεισμός 5,7 Ρίχτερ έπληξε την επαρχία Βαν στην ανατολική Τουρκία – Βγήκαν στους δρόμους οι κάτοικοι της περιοχής",
+          "url": "https://www.ertnews.gr/eidiseis/seismos-5-7-rixter-eplikse-tin-eparxia-van-stin-anatoliki-tourkia-vgikan-stous-dromous-oi-katoikoi-tis-perioxis/",
+          "publishedAt": "2026-12-19T22:01:56+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/07/seismografos-5-1200x675-1.jpg"
+        },
+        {
+          "title": "Ιορδανία: Οι δράστες της φονικής επίθεσης σε ελληνορθόδοξη εκκλησία, που καταδικάστηκαν σε θάνατο, θα εκτελεστούν σήμερα το βράδυ",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/iordania-oi-drastes-tis-fonikis-epithesis-se-ellinorthodoksi-ekklisia-pou-katadikastikan-se-thanato-tha-ektelestoun-simera-to-vrady/",
+          "publishedAt": "2026-12-19T21:55:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26298525704891-scaled.jpg"
+        },
+        {
           "title": "Σερβία: Διεθνοποιείται η έρευνα για τις εκρήξεις στο εργοστάσιο «Prva iskra» στο Μπάριτς",
           "url": "https://www.ertnews.gr/eidiseis/diethni/servia-diethnopoieitai-i-ereyna-gia-tis-ekrikseis-sto-ergostasio-prva-iskra-sto-mparits/",
           "publishedAt": "2026-12-19T21:40:00+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Μπούγας στο ΕΡΤnews για υποκλοπές: Υπερισχύει η πολιτική σκοπιμότητα – Δεν είναι  μείζον ζήτημα αυτές οι υποθέσεις έως ότου αποφανθεί η Δικαιοσύνη",
-          "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/mpougas-sto-ertnews-gia-ypoklopes-yperisxyei-i-politiki-skopimotita-den-einai-meizon-zitima-aytes-oi-ypotheseis-eos-otou-apofanthei-i-dikaiosyni/",
-          "publishedAt": "2026-12-19T21:26:42+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/11/mpougas.jpg"
-        },
-        {
-          "title": "Με Βάργκα στη Θεσσαλονίκη η ΑΕΚ, εκτός Αριάγκα και Ζούμπκοφ",
-          "url": "https://www.ertnews.gr/athlitismos/me-vargka-sti-thessaloniki-i-aek-ektos-ariagka-kai-zoumpkof/",
-          "publishedAt": "2026-12-19T21:14:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/varga-jovic-2026.jpg"
-        },
-        {
-          "title": "Αποκαταστάθηκε η κυκλοφορία στη Γραμμή 2 του Μετρό",
-          "url": "https://www.ertnews.gr/eidiseis/ellada/apokatastathike-i-kykloforia-sti-grammi-2-tou-metro-2/",
-          "publishedAt": "2026-12-19T21:02:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/5553970-scaled.jpg"
-        },
-        {
-          "title": "Σαουδαραβικές επιθέσεις σε τρία πλοία που κατευθύνονταν προς λιμάνι της Υεμένης – Οι Χούθι απειλούν με αντίποινα",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/saoudaravikes-epitheseis-se-tria-ploia-pou-kateythynontan-pros-limani-tis-yemenis-oi-xouthi-apeiloun-me-antipoina/",
-          "publishedAt": "2026-12-19T20:48:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26351291054642.jpg"
-        },
-        {
-          "title": "Λαϊκή Δημοκρατία του Κονγκό: Οι συγκρούσεις εμποδίζουν την αντιμετώπιση του Έμπολα – Έκκληση του ΠΟΥ για εκεχειρία",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/laiki-dimokratia-tou-kongko-oi-sygkrouseis-empodizoun-tin-antimetopisi-tou-empola-ekklisi-tou-pou-gia-ekexeiria/",
-          "publishedAt": "2026-12-19T20:29:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/06/congo-1.jpg"
-        },
-        {
-          "title": "Premier League: Ο Χάαλαντ νίκησε τον Τζολάκη, η Σίτι 2-1 την Χαλ",
-          "url": "https://www.ertnews.gr/athlitismos/premier-league-o-xaalant-nikise-ton-tzolaki-i-siti-2-1-tin-xal/",
-          "publishedAt": "2026-12-19T20:19:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/haaland-mancity-hull-2026.jpg"
-        },
-        {
-          "title": "Ιταλία: Εισβολέας προκάλεσε ζημιές άνω των 11 εκατ. ευρώ σε έργα τέχνης σημαντικής συλλογής που στεγάζεται σε ρωμαϊκή βίλα",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/italia-eisvoleas-prokalese-zimies-ano-ton-11-ekat-eyro-se-erga-texnis-simantikis-syllogis-pou-stegazetai-se-romaiki-vila/",
-          "publishedAt": "2026-12-19T20:12:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap22353414932637-scaled.jpg"
-        },
-        {
-          "title": "Όποιος επιτεθεί στην Κούβα θα βρεθεί μπροστά σε «επίγεια κόλαση», προειδοποιεί ο πρόεδρος Κανέλ μετά τις απειλές Τραμπ",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/opoios-epitethei-stin-kouva-tha-vrethei-mprosta-se-epigeia-kolasi-proeidopoiei-o-proedros-kanel-meta-tis-apeiles-tramp/",
-          "publishedAt": "2026-12-19T19:56:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26016541319650-scaled.jpg"
-        },
-        {
-          "title": "Γαλλία: Διαδηλώσεις σε όλη τη χώρα κατά του αυξημένου κόστους διαβίωσης",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/gallia-diadiloseis-se-oli-ti-xora-kata-tou-ayksimenou-kostous-diaviosis/",
-          "publishedAt": "2026-12-19T19:39:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/11/000-d73a7qk-scaled.jpg"
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26351648936527-scaled.jpg"
         }
       ],
-      "checkedAt": "2026-12-19T21:45:28.081355+00:00"
+      "checkedAt": "2026-12-20T00:09:54.838689+00:00"
     },
     {
       "id": "olympia",
       "items": [
+        {
+          "title": "Καταγγελία-βόμβα από τον Πέτρο Κουσουλο: Απειλούν την ζωή μου",
+          "url": "https://www.olympia.gr/1676351/viral/kataggelia-vomva-apo-ton-petro-koysoylo-apeiloyn-tin-zoi-moy/",
+          "publishedAt": "2026-12-19T22:32:44+00:00",
+          "thumbnail": ""
+        },
         {
           "title": "«Περιμένοντας τους βαρβάρους» στον Δήμο Αθηναίων: Η πρόταση για ψήφο αλλοδαπών και ο προφητικός Καβάφης",
           "url": "https://www.olympia.gr/1676348/apopsi/perimenontas-toys-varvaroys-ston-dimo-athinaion-i-protasi-gia-psifo-allodapon-kai-o-profitikos-kavafis/",
@@ -254,19 +260,31 @@
           "url": "https://www.olympia.gr/1676332/ellada/prosochi-se-nea-tilefoniki-apati-zitoyn-stoicheia-kartas-me-proschima-epidoma-480-eyro-gia-soyper-market/",
           "publishedAt": "2026-12-19T17:20:23+00:00",
           "thumbnail": ""
-        },
-        {
-          "title": "Κυριάκος Βελοπουλος: Δούκας  και  ΠΑΣΟΚ είναι “δεκανίκια” της Νέας Δημοκρατίας",
-          "url": "https://www.olympia.gr/1676306/politiki/kyriakos-velopoylos-doykas-kai-pasok-einai-quot-dekanikia-quot-tis-neas-dimokratias/",
-          "publishedAt": "2026-12-19T17:00:59+00:00",
-          "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-19T21:45:28.293594+00:00"
+      "checkedAt": "2026-12-20T00:09:55.085642+00:00"
     },
     {
       "id": "onsports",
       "items": [
+        {
+          "title": "Ρόμα - Γιουβέντους 0-3: Εμφατικό πέρασμα από το «Ολίμπικο» για τη «Μεγάλη Κυρία»",
+          "url": "https://www.onsports.gr/podosfairo/story/881957/roma-giouventous-0-3-emfatiko-perasma-apo-to-olimpiko-gia-ti-megali-kyria",
+          "publishedAt": "2026-12-19T21:53:50+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/a14aeda2-ap26353728015882.jpg?t=GiGxlAeg2PO9u22vVtgmcA"
+        },
+        {
+          "title": "Δευτέρα (21/12) η μαγνητική του Μιχαηλίδη - «Σε αναμμένα κάρβουνα» στον ΠΑΟΚ",
+          "url": "https://www.onsports.gr/podosfairo/superleague/story/881956/deftera-21-12-i-magnitiki-tou-mixailidi-se-anammena-karvouna-ston-paok",
+          "publishedAt": "2026-12-19T21:46:36+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/f85d0893-7214686.jpg?t=c5SLXcK1uIykZJ3kc8-blQ"
+        },
+        {
+          "title": "Τα highlights από το «διπλό» του Περιστερίου επί των Βίκος Φalcons (vid)",
+          "url": "https://www.onsports.gr/basket/basket-league/video/881941/ta-highlights-apo-to-diplo-tou-peristeriou-epi-ton-vikos-falcons-vid",
+          "publishedAt": "2026-12-19T21:23:25+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/97b08688-7213687.jpg?t=JKmvv3KrHYYnBkAV1aywPQ"
+        },
         {
           "title": "Με 24 παίκτες η αποστολή της Καλαμάτας κόντρα στον ΟΦΗ",
           "url": "https://www.onsports.gr/podosfairo/superleague/story/881936/me-24-paiktes-i-apostoli-tis-kalamatas-kontra-ston-ofi",
@@ -308,28 +326,10 @@
           "url": "https://www.onsports.gr/podosfairo/superleague/story/881951/super-league-i-vathmologia-meta-ti-niki-tou-paok-stin-tripoli",
           "publishedAt": "2026-12-19T20:08:18+00:00",
           "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/3d7d8d0b-5510968.jpg?t=nNVjZosjTMcdshV-EBbu_Q"
-        },
-        {
-          "title": "Κηφισιά - Ατρόμητος 2-1: Με φοβερή ανατροπή επέστρεψε στις νίκες η ομάδα του Λέτο",
-          "url": "https://www.onsports.gr/podosfairo/superleague/story/881950/kifisia-atromitos-2-1-me-foveri-anatropi-epestrepse-stis-nikes-i-omada-tou-leto",
-          "publishedAt": "2026-12-19T19:58:02+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/e6bd1c6a-7214710.jpg?t=7mcRq5-UIGG_sM6ob_roxA"
-        },
-        {
-          "title": "Στην Αντβέρπ συνεχίζει την καριέρα του ο Ζιντσένκο",
-          "url": "https://www.onsports.gr/podosfairo/story/881918/stin-antverp-synexizei-tin-kariera-tou-o-zintsenko",
-          "publishedAt": "2026-12-19T19:56:00+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/5aaafbc1-ap25072478097181.jpg?t=K086NxqO4ZwxWLJGVQzMwA"
-        },
-        {
-          "title": "Κέρδισε την Τότεναμ με σούπερ Χάκπο και επέστρεψε στην τετράδα η Λίβερπουλ",
-          "url": "https://www.onsports.gr/podosfairo/story/881948/kerdise-tin-totenam-me-soyper-xakpo-kai-epestrepse-stin-tetrada-i-liverpoul",
-          "publishedAt": "2026-12-19T19:51:51+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/19/c130c15a-ap26353693641814.jpg?t=mRMC_rDtcBRxhIi3TB__Mw"
         }
       ],
-      "checkedAt": "2026-12-19T21:45:28.586670+00:00"
+      "checkedAt": "2026-12-20T00:09:55.214819+00:00"
     }
   ],
-  "savedAt": "2026-12-19T21:45:28.586682+00:00"
+  "savedAt": "2026-12-20T00:09:55.214833+00:00"
 }
