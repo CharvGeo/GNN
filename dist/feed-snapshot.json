@@ -4,203 +4,245 @@
       "id": "kathimerini",
       "items": [
         {
+          "title": "Μαρούσι: Σύγκρουση ΙΧ με αστικό λεωφορείο στη λεωφόρο Κηφισίας",
+          "url": "https://www.kathimerini.gr/society/564677545/maroysi-sygkroysi-ich-me-astiko-leoforeio-sti-leoforo-kifisias/",
+          "publishedAt": "2026-12-25T06:44:38+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/11/15s6asthenoforo.jpg"
+        },
+        {
+          "title": "Γρίπη και COVID-19: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις",
+          "url": "https://www.kathimerini.gr/society/564677536/gripi-kai-covid-19-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis/",
+          "publishedAt": "2026-12-25T06:38:16+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/shutterstock_2714031697-scaled-1.jpg"
+        },
+        {
+          "title": "Ο Τραμπ θα υπογράψει νομοσχέδιο που περιορίζει τις εξαγωγές προηγμένων τσιπ στην Κίνα",
+          "url": "https://www.kathimerini.gr/world/564677527/o-tramp-tha-ypograpsei-nomoschedio-poy-periorizei-tis-exagoges-proigmenon-tsip-stin-kina/",
+          "publishedAt": "2026-12-25T06:22:37+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/AP26349852655325-1.jpg"
+        },
+        {
+          "title": "Η ιδιαίτερη ιστορία του γνωστού τραγουδιού που ερμήνευσε  ο «χριστουγεννιάτικος» Σταμάτης Κραουνάκης",
+          "url": "https://www.kathimerini.gr/culture/music/564672529/i-idiaiteri-istoria-toy-gnostoy-tragoydioy-poy-ermineyse-o-christoygenniatikos-stamatis-kraoynakis/",
+          "publishedAt": "2026-12-25T06:04:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/90252403437.jpg"
+        },
+        {
+          "title": "Επίσημες μεν, εύκολες δε: 7 πολύχρωμες σαλάτες για το γιορτινό τραπέζι",
+          "url": "https://www.kathimerini.gr/k/gastronomos/564670057/episimes-men-eykoles-de-7-polychromes-salates-gia-to-giortino-trapezi/",
+          "publishedAt": "2026-12-25T06:00:29+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/prasini-salata-me-esperidoeidi-rodia-kai-karydia-gastronomos-768x960-2.jpg"
+        },
+        {
+          "title": "ΗΠΑ: Η κακοκαιρία στην ανατολική ακτή προκάλεσε χάος στα αεροδρόμια",
+          "url": "https://www.kathimerini.gr/world/564677518/ipa-i-kakokairia-stin-anatoliki-akti-prokalese-chaos-sta-aerodromia/",
+          "publishedAt": "2026-12-25T05:53:13+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/2026-12-24T223744Z_1653317690_RC2LEPA7XOP1_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL-scaled-1.jpg"
+        },
+        {
+          "title": "Σαν σήμερα: 25 Δεκεμβρίου 1758 – Ο κομήτης του Χάλεϊ γίνεται ορατός από τη Γη",
+          "url": "https://www.kathimerini.gr/istoria/564670237/san-simera-25-dekemvrioy-1758-o-komitis-chalei-ginetai-oratos-apo-ti-gi/",
+          "publishedAt": "2026-12-25T05:30:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/Lspn_comet_halley.jpg"
+        },
+        {
+          "title": "Ντόναλντ Τραμπ: Θα αποφασίσουμε τις προσεχείς εβδομάδες για μια ενδεχόμενη στρατιωτική επίθεση εναντίον της Κούβας",
+          "url": "https://www.kathimerini.gr/world/564677512/ntonalnt-tramp-tha-apofasisoyme-tis-prosecheis-evdomades-gia-mia-endechomeni-stratiotiki-epithesi-enantion-tis-koyvas/",
+          "publishedAt": "2026-12-25T05:24:38+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/2026-12-25T025353Z_1629356360_RC2MEPAX15AM_RTRMADP_3_USA-TRUMP-scaled-1.jpg"
+        },
+        {
+          "title": "Ισπανία: Ο βασιλιάς Φελίπε προειδοποιεί για τον κίνδυνο να επικρατήσει «κλίμα αντιπαράθεσης» στη χώρα",
+          "url": "https://www.kathimerini.gr/world/564677497/ispania-o-vasilias-felipe-proeidopoiei-gia-ton-kindyno-na-epikratisei-klima-antiparathesis-sti-chora/",
+          "publishedAt": "2026-12-25T05:14:51+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/2026-12-24T203112Z_1182142714_RC2KEPA4MC5O_RTRMADP_3_CHRISTMAS-SEASON-SPAIN-KING-scaled-1.jpg"
+        },
+        {
           "title": "Εορτολόγιο: Ποιοι γιορτάζουν σήμερα 25 Δεκεμβρίου",
           "url": "https://www.kathimerini.gr/eortologio/564659926/eortologio-poioi-giortazoyn-simera-25-dekemvrioy/",
           "publishedAt": "2026-12-24T22:00:00+00:00",
           "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/25.___1_1920_1080.jpg"
-        },
-        {
-          "title": "Στοιχειωμένα σπίτια σε τιμή ευκαιρίας",
-          "url": "https://www.kathimerini.gr/k/k-magazine/564673780/stoicheiomena-spitia-se-timi-eykairias/",
-          "publishedAt": "2026-12-24T21:52:32+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/c1-6.jpg"
-        },
-        {
-          "title": "Τελικά, πού πάνε οι μάγοι όταν μεγαλώνουν;",
-          "url": "https://www.kathimerini.gr/k/k-magazine/564673939/telika-poy-pane-oi-magoi-otan-megalonoyn-2/",
-          "publishedAt": "2026-12-24T21:36:17+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/c9-5.jpg"
-        },
-        {
-          "title": "Κούβα: Οι αμερικανικές κυρώσεις χτυπούν τώρα και τους ιδιώτες",
-          "url": "https://www.kathimerini.gr/world/564677479/koyva-oi-amerikanikes-kyroseis-chtypoyn-tora-kai-toys-idiotes/",
-          "publishedAt": "2026-12-24T21:22:39+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/AP686892349283-1-1.jpg"
-        },
-        {
-          "title": "Χριστουγεννιάτικη κακοκαιρία με βροχές και καταιγίδες – Ο καιρός στην Αττική",
-          "url": "https://www.kathimerini.gr/society/564677467/christoygenniatiki-kakokairia-me-vroches-kai-kataigides-o-kairos-stin-attiki/",
-          "publishedAt": "2026-12-24T21:06:29+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/5520207-1.jpg"
-        },
-        {
-          "title": "Σε κρίσιμη κατάσταση η γυναίκα που τραυματίστηκε σε τροχαίο στον Αλιμο",
-          "url": "https://www.kathimerini.gr/society/564677491/se-krisimi-katastasi-i-gynaika-poy-traymatistike-se-trochaio-ston-alimo/",
-          "publishedAt": "2026-12-24T20:50:00+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/2476355-scaled-1.jpg"
-        },
-        {
-          "title": "Ασπρόπυργος: Υπό έλεγχο η φωτιά στις εγκαταστάσεις εταιρείας logistics – Βίντεο",
-          "url": "https://www.kathimerini.gr/society/564677458/aspropyrgos-stis-floges-egkatastaseis-etaireias-logistics-vinteo/",
-          "publishedAt": "2026-12-24T20:36:13+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/5520168_1_-scaled-1.jpg"
-        },
-        {
-          "title": "Λιβύη: Ο Χαλίφα Χαφτάρ παρέδωσε την ηγεσία των ενόπλων δυνάμεων στον γιο του",
-          "url": "https://www.kathimerini.gr/world/564677452/livyi-o-chalifa-chaftar-paredose-tin-igesia-ton-enoplon-dynameon-ston-gio-toy/",
-          "publishedAt": "2026-12-24T20:35:00+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/5225164-scaled-1-1.jpg"
-        },
-        {
-          "title": "Το Claude μάς γύρισε την πλάτη",
-          "url": "https://www.kathimerini.gr/life/techniti-noimosyni/564677446/to-claude-mas-gyrise-tin-plati/",
-          "publishedAt": "2026-12-24T20:21:42+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/shutterstock_2827451573-scaled.jpg"
-        },
-        {
-          "title": "Μασκ – Χουάνγκ: Τα μυστικά μιας εύθραυστης συμμαχίας 250 δισ. δολαρίων",
-          "url": "https://www.kathimerini.gr/world/564677398/mask-choyangk-ta-mystika-mias-eythraystis-symmachias-250-dis-dolarion/",
-          "publishedAt": "2026-12-24T20:07:28+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/musk_huang_montage_centered.jpg"
         }
       ],
-      "checkedAt": "2026-12-25T00:41:39.336390+00:00"
+      "checkedAt": "2026-12-25T07:05:58.684361+00:00"
     },
     {
       "id": "naftemporiki",
       "items": [
         {
-          "title": "Πάπας Λέων: Είθε η ειρήνη των Χριστουγέννων να εξαπλωθεί σε όλο τον κόσμο",
-          "url": "https://www.naftemporiki.gr/kosmos/2208152/papas-leon-eithe-i-eirini-ton-christoygennon-na-exaplothei-se-olo-ton-kosmo/?utm_source=rss&utm_medium=rss&utm_campaign=papas-leon-eithe-i-eirini-ton-christoygennon-na-exaplothei-se-olo-ton-kosmo",
-          "publishedAt": "2026-12-24T22:02:52+00:00",
+          "title": "Εφημερίδες: Τα πρωτοσέλιδα των Χριστουγέννων",
+          "url": "https://www.naftemporiki.gr/politics/2208179/efimerides-ta-protoselida-ton-christoygennon/?utm_source=rss&utm_medium=rss&utm_campaign=efimerides-ta-protoselida-ton-christoygennon",
+          "publishedAt": "2026-12-25T06:59:29+00:00",
           "thumbnail": ""
         },
         {
-          "title": "ΕΙΝΑΠ: Καταγγέλλει το κλείσιμο της ΜΑΦ στο νοσοκομείο «Γ. Γεννηματάς»",
-          "url": "https://www.naftemporiki.gr/health/2208151/einap-kataggellei-to-kleisimo-tis-maf-sto-nosokomeio-g-gennimatas/?utm_source=rss&utm_medium=rss&utm_campaign=einap-kataggellei-to-kleisimo-tis-maf-sto-nosokomeio-g-gennimatas",
-          "publishedAt": "2026-12-24T21:36:31+00:00",
+          "title": "Γιατί γιορτάζουμε τα Χριστούγεννα στις 25 Δεκεμβρίου – Πώς καθιερώθηκε η ημερομηνία της Γέννησης του Χριστού",
+          "url": "https://www.naftemporiki.gr/society/2208178/giati-giortazoyme-ta-christoygenna-stis-25-dekemvrioy-pos-kathierothike-i-imerominia-tis-gennisis-toy-christoy/?utm_source=rss&utm_medium=rss&utm_campaign=giati-giortazoyme-ta-christoygenna-stis-25-dekemvrioy-pos-kathierothike-i-imerominia-tis-gennisis-toy-christoy",
+          "publishedAt": "2026-12-25T06:45:47+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Ο Κιμ κλείνει τη στρόφιγγα των πυρομαχικών προς τον Πούτιν – Τι συμβαίνει στη συμμαχία Μόσχας και Πιονγκγιάνγκ",
-          "url": "https://www.naftemporiki.gr/kosmos/2208034/o-kim-kleinei-ti-strofigga-ton-pyromachikon-pros-ton-poytin-ti-symvainei-sti-symmachia-moschas-kai-piongkgiangk/?utm_source=rss&utm_medium=rss&utm_campaign=o-kim-kleinei-ti-strofigga-ton-pyromachikon-pros-ton-poytin-ti-symvainei-sti-symmachia-moschas-kai-piongkgiangk",
-          "publishedAt": "2026-12-24T21:20:23+00:00",
+          "title": "Ποιοι θα δουν αυξήσεις εισοδημάτων και μειώσεις φόρων το 2027",
+          "url": "https://www.naftemporiki.gr/finance/economy/2208176/poioi-tha-doyn-ayxiseis-eisodimaton-kai-meioseis-foron-to-2027/?utm_source=rss&utm_medium=rss&utm_campaign=poioi-tha-doyn-ayxiseis-eisodimaton-kai-meioseis-foron-to-2027",
+          "publishedAt": "2026-12-25T06:43:05+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Ασπρόπυργος: Υπό έλεγχο η φωτιά στις αποθήκες εταιρείας logistics – Στο «παρά πέντε» είχαν φύγει οι εργαζόμενοι",
-          "url": "https://www.naftemporiki.gr/society/2208148/aspropyrgos-ypo-elegcho-i-fotia-stis-apothikes-etaireias-logistics-sto-para-pente-eichan-fygei-oi-ergazomenoi/?utm_source=rss&utm_medium=rss&utm_campaign=aspropyrgos-ypo-elegcho-i-fotia-stis-apothikes-etaireias-logistics-sto-para-pente-eichan-fygei-oi-ergazomenoi",
-          "publishedAt": "2026-12-24T21:18:46+00:00",
+          "title": "Covid-19 & γρίπη: Στα όριά τους τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις",
+          "url": "https://www.naftemporiki.gr/health/2208173/covid-19-gripi-sta-oria-toys-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis/?utm_source=rss&utm_medium=rss&utm_campaign=covid-19-gripi-sta-oria-toys-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis",
+          "publishedAt": "2026-12-25T06:26:44+00:00",
           "thumbnail": ""
         },
         {
-          "title": "«Δύσκολη η κατάληψη του Ντονμπάς», παραδέχεται ο Πούτιν",
-          "url": "https://www.naftemporiki.gr/kosmos/2208147/dyskoli-i-katalipsi-toy-ntonmpas-paradechetai-o-poytin/?utm_source=rss&utm_medium=rss&utm_campaign=dyskoli-i-katalipsi-toy-ntonmpas-paradechetai-o-poytin",
-          "publishedAt": "2026-12-24T21:14:12+00:00",
+          "title": "Κίνα: Οι έξυπνοι συνοριακοί σταθμοί συμβάλλουν στη μείωση του κόστους",
+          "url": "https://www.naftemporiki.gr/finance/world/2207909/kina-oi-exypnoi-synoriakoi-stathmoi-symvalloyn-sti-meiosi-toy-kostoys/?utm_source=rss&utm_medium=rss&utm_campaign=kina-oi-exypnoi-synoriakoi-stathmoi-symvalloyn-sti-meiosi-toy-kostoys",
+          "publishedAt": "2026-12-25T06:12:38+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Reuters: Η Τουρκία ξεκινά την μεταφορά των S-400 στην Ινδονησία",
-          "url": "https://www.naftemporiki.gr/kosmos/2208143/reuters-i-toyrkia-xekinise-tin-metafora-ton-s-400-stin-indonisia/?utm_source=rss&utm_medium=rss&utm_campaign=reuters-i-toyrkia-xekinise-tin-metafora-ton-s-400-stin-indonisia",
-          "publishedAt": "2026-12-24T20:47:25+00:00",
+          "title": "Τραμπ: Θα εξακριβώσουμε άμεσα τα αίτια των εκρήξεων σε εργοστάσιο πυρομαχικών στη Σερβία",
+          "url": "https://www.naftemporiki.gr/kosmos/2208171/tramp-tha-exakrivosoyme-amesa-ta-aitia-ton-fonikon-ekrixeon-se-ergostasio-pyromachikon-sti-servia/?utm_source=rss&utm_medium=rss&utm_campaign=tramp-tha-exakrivosoyme-amesa-ta-aitia-ton-fonikon-ekrixeon-se-ergostasio-pyromachikon-sti-servia",
+          "publishedAt": "2026-12-25T05:59:17+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Ελ Νίνιο – Περού: Μεγαλώνει η λίστα των νεκρών από την κατολίσθηση λάσπης",
-          "url": "https://www.naftemporiki.gr/kosmos/2208144/el-ninio-peroy-megalonei-i-lista-ton-nekron-apo-tin-katolisthisi-laspis/?utm_source=rss&utm_medium=rss&utm_campaign=el-ninio-peroy-megalonei-i-lista-ton-nekron-apo-tin-katolisthisi-laspis",
-          "publishedAt": "2026-12-24T20:43:55+00:00",
+          "title": "ΗΠΑ: Καθυστερήσεις πτήσεων λόγω κακοκαιρίας στα ανατολικά – Ταλαιπωρία για εκατομμύρια ταξιδιώτες",
+          "url": "https://www.naftemporiki.gr/kosmos/2208170/ipa-kathysteriseis-ptiseon-logo-kakokairias-sta-anatolika-talaiporia-gia-ekatommyria-taxidiotes/?utm_source=rss&utm_medium=rss&utm_campaign=ipa-kathysteriseis-ptiseon-logo-kakokairias-sta-anatolika-talaiporia-gia-ekatommyria-taxidiotes",
+          "publishedAt": "2026-12-25T05:43:32+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Γερμανία: Πυροβολισμοί έξω από γυμναστήριο – Σε κρίσιμη κατάσταση 33χρονος",
-          "url": "https://www.naftemporiki.gr/kosmos/2208142/germania-pyrovolismoi-exo-apo-gymnastirio-se-krisimi-katastasi-33chronos/?utm_source=rss&utm_medium=rss&utm_campaign=germania-pyrovolismoi-exo-apo-gymnastirio-se-krisimi-katastasi-33chronos",
-          "publishedAt": "2026-12-24T20:35:45+00:00",
+          "title": "Ιαπωνία: Πάνω από 10 δισ. δολ. για φιλοξενία στρατευμάτων των ΗΠΑ τα επόμενα 5 χρόνια",
+          "url": "https://www.naftemporiki.gr/kosmos/2208168/iaponia-pano-apo-10-dis-dol-gia-filoxenia-strateymaton-ton-ipa-ta-epomena-5-chronia/?utm_source=rss&utm_medium=rss&utm_campaign=iaponia-pano-apo-10-dis-dol-gia-filoxenia-strateymaton-ton-ipa-ta-epomena-5-chronia",
+          "publishedAt": "2026-12-25T05:31:47+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Χεζμπολάχ: Αναστέλει τις διαδηλώσεις  λόγω Χριστουγέννων",
-          "url": "https://www.naftemporiki.gr/kosmos/2208139/chezmpolach-anastelei-tis-diadiloseis-logo-christoygennon/?utm_source=rss&utm_medium=rss&utm_campaign=chezmpolach-anastelei-tis-diadiloseis-logo-christoygennon",
-          "publishedAt": "2026-12-24T20:30:38+00:00",
+          "title": "Από την Ινδία στην Ευρώπη μέσω Πειραιά; Oι προϋποθέσεις επιτυχίας του IMEC",
+          "url": "https://www.naftemporiki.gr/opinion/2207926/apo-tin-india-stin-eyropi-meso-peiraia-oi-proypotheseis-epitychias-toy-imec/?utm_source=rss&utm_medium=rss&utm_campaign=apo-tin-india-stin-eyropi-meso-peiraia-oi-proypotheseis-epitychias-toy-imec",
+          "publishedAt": "2026-12-25T05:18:49+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Κακοκαιρία στην Αττική: Διακοπές κυκλοφορίας σε Μάνδρα, Αγία Παρασκευή, Κερατέα και Κορωπί",
-          "url": "https://www.naftemporiki.gr/society/2208138/kakokairia-stin-attiki-diakopes-kykloforias-se-mandra-agia-paraskeyi-keratea-kai-koropi/?utm_source=rss&utm_medium=rss&utm_campaign=kakokairia-stin-attiki-diakopes-kykloforias-se-mandra-agia-paraskeyi-keratea-kai-koropi",
-          "publishedAt": "2026-12-24T20:04:44+00:00",
+          "title": "Ειδική εκπαίδευση αστυνομικών στην αντιμετώπιση της αθλητικής βίας",
+          "url": "https://www.naftemporiki.gr/society/2208166/eidiki-ekpaideysi-astynomikon-se-themata-asfaleias-athlitikon-ekdiloseon-kai-antimetopisis-athlitikis-vias/?utm_source=rss&utm_medium=rss&utm_campaign=eidiki-ekpaideysi-astynomikon-se-themata-asfaleias-athlitikon-ekdiloseon-kai-antimetopisis-athlitikis-vias",
+          "publishedAt": "2026-12-25T05:07:08+00:00",
           "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-25T00:41:39.607370+00:00"
+      "checkedAt": "2026-12-25T07:05:59.124635+00:00"
     },
     {
       "id": "ert",
       "items": [
         {
-          "title": "ΛΔ Κονγκό: Τουλάχιστον 115 νεκροί από τις καταστροφικές πλημμύρες – Ζημιές σε χιλιάδες νοικοκυριά",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/ld-kongko-toulaxiston-115-nekroi-apo-tis-katastrofikes-plimmyres-zimies-se-xiliades-noikokyria/",
-          "publishedAt": "2026-12-25T00:28:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26358424679117-scaled.jpg"
+          "title": "Ανατροπή στο χριστουγεννιάτικο σκηνικό στο Σίδνεϊ: Κακοκαιρία, πολικό ψύχος και χιλιάδες σπίτια στο σκοτάδι",
+          "url": "https://www.ertnews.gr/eidiseis/anatropi-sto-xristougenniatiko-skiniko-sto-sidnei-kakokairia-poliko-psyxos-kai-xiliades-spitia-sto-skotadi/",
+          "publishedAt": "2026-12-25T06:57:02+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/05/sisnei-opera-limani.jpg"
         },
         {
-          "title": "Βασιλιάς Φελίπε: Έκκληση για ενότητα στην Ισπανία – «Δεν αξίζει στους νέους μια διχασμένη χώρα»",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/vasilias-felipe-ekklisi-gia-enotita-stin-ispania-den-aksizei-stous-neous-mia-dixasmeni-xora/",
-          "publishedAt": "2026-12-25T00:12:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/king-felipe-768x512-1.jpg"
+          "title": "Ταϊλάνδη: Πέντε καταδίκες για την τραγωδία με το σχολικό λεωφορείο και τους 23 νεκρούς",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/tailandi-pente-katadikes-gia-tin-tragodia-me-to-sxoliko-leoforeio-kai-tous-23-nekrous/",
+          "publishedAt": "2026-12-25T06:51:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap24278191702335-scaled.jpg"
         },
         {
-          "title": "Νικήτας Κακλαμάνης: Σταθμός στις σχέσεις Ελλάδας και Αλγερίας η έναρξη της απευθείας αεροπορικής σύνδεσης Αλγέρι-Αθήνα",
-          "url": "https://www.ertnews.gr/eidiseis/ellada/nikitas-kaklamanis-stathmos-stis-sxeseis-elladas-kai-algerias-i-enarksi-tis-apeytheias-aeroporikis-syndesis-algeri-athina/",
-          "publishedAt": "2026-12-24T23:55:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/6448529-768x512-1-111-1.jpg"
+          "title": "Ολλανδία: Χριστούγεννα κάτω από τη γη – Ένα παλιό λατομείο μεταμορφώθηκε σε εντυπωσιακή εορταστική αγορά",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/ollandia-xristougenna-kato-apo-ti-gi-ena-palio-latomeio-metamorfothike-se-entyposiaki-eortastiki-agora/",
+          "publishedAt": "2026-12-25T06:42:28+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26349261733555-scaled.jpg"
         },
         {
-          "title": "Τραμπ: Έτοιμος να υπογράψει το νομοσχέδιο για τους περιορισμούς στην πρόσβαση της Κίνας σε αμερικανικά τσιπ AI",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/tramp-etoimos-na-ypograpsei-to-nomosxedio-gia-tous-periorismous-stin-prosvasi-tis-kinas-se-amerikanika-tsip-ai/",
-          "publishedAt": "2026-12-24T23:39:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/trump-3-06042026-768x511-1.jpg"
+          "title": "Χριστούγεννα με μήνυμα ειρήνης από τον πάπα Λέοντα ΙΔ΄ – «Λίγοι αλλά θαρραλέοι» πιστοί στη Βηθλεέμ",
+          "url": "https://www.ertnews.gr/eidiseis/xristougenna-me-minyma-eirinis-apo-ton-papa-leonta-id-ligoi-alla-tharraleoi-pistoi-sti-vithleem/",
+          "publishedAt": "2026-12-25T06:37:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/05/ap26126293970312.jpg"
         },
         {
-          "title": "Δομινικανή Δημοκρατία: Κατάσχεση 1,3 τόνων κοκαΐνης σε συνεργασία με αμερικανικές δυνάμεις",
-          "url": "https://www.ertnews.gr/eidiseis/dominikani-dimokratia-katasxesi-1-3-tonon-kokainis-se-synergasia-me-amerikanikes-dynameis/",
-          "publishedAt": "2026-12-24T23:22:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/doc-20261224-32785882-13471603-scaled.jpg"
+          "title": "Μαρούσι: Σύγκρουση ΙΧ με αστικό λεωφορείο στη λεωφόρο Κηφισίας – Στο νοσοκομείο ο οδηγός του αυτοκινήτου",
+          "url": "https://www.ertnews.gr/eidiseis/marousi-sygkrousi-ix-me-astiko-leoforeio-sti-leoforo-kifisias-sto-nosokomeio-o-odigos-tou-aytokinitou/",
+          "publishedAt": "2026-12-25T06:28:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/screenshot-2026-12-25-082750.png"
         },
         {
-          "title": "Πλησιάζει σε Λόιντ ο Ολυμπιακός",
-          "url": "https://www.ertnews.gr/eidiseis/plisiazei-se-loint-o-olympiakos/",
-          "publishedAt": "2026-12-24T23:06:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/5374956-scaled.jpg"
+          "title": "Από τη Νέα Υόρκη έως το Βατικανό: Τα εμβληματικά χριστουγεννιάτικα δέντρα του κόσμου και οι ιστορίες τους",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/apo-ti-nea-yorki-eos-to-vatikano-ta-emvlimatika-xristougenniatika-dentra-tou-kosmou-kai-oi-istories-tous/",
+          "publishedAt": "2026-12-25T06:19:33+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26337157428213-scaled.jpg"
         },
         {
-          "title": "Ιράκ: Τουλάχιστον πέντε νεκροί από επίθεση drone εναντίον αυτοκινήτων σε προπύργιο της Χεζμπολάχ",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/irak-toulaxiston-pente-nekroi-apo-epithesi-drone-enantion-aytokiniton-se-propyrgio-tis-xezmpolax/",
-          "publishedAt": "2026-12-24T22:48:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap21311388400032-scaled.jpg"
+          "title": "Ποιοι εργαζόμενοι θα δουν αυξήσεις το 2027 – Τα νέα ποσά ανά τριετία",
+          "url": "https://www.ertnews.gr/eidiseis/oikonomia/poioi-ergazomenoi-tha-doun-ayksiseis-to-2027-ta-nea-posa-ana-trietia/",
+          "publishedAt": "2026-12-25T06:07:36+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/eyro-768x491-1.jpg"
         },
         {
-          "title": "Η Χεζμπολάχ ανακοίνωσε την αναστολή των διαδηλώσεών της λόγω Χριστουγέννων",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/i-xezmpolax-anakoinose-tin-anastoli-ton-diadiloseon-tis-logo-xristougennon/",
-          "publishedAt": "2026-12-24T22:30:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26358627720938-scaled.jpg"
+          "title": "Καιρός: Με διαστήματα ηλιοφάνειας και τοπικές βροχές τα Χριστούγεννα – Κακοκαιρία με χιόνια και έως 9 μποφόρ το Σαββατοκύριακο",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/kairos-me-diastimata-iliofaneias-kai-topikes-vroxes-ta-xristougenna-kakokairia-me-xionia-kai-eos-9-mpofor-to-savvatokyriako/",
+          "publishedAt": "2026-12-25T05:58:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/5520190.jpg"
         },
         {
-          "title": "Γερμανία: Ένοπλος πυροβόλησε και τραυμάτισε σοβαρά 33χρονο άνδρα έξω από γυμναστήριο",
-          "url": "https://www.ertnews.gr/eidiseis/germania-enoplos-pyrovolise-kai-traymatise-sovara-33xrono-andra-ekso-apo-gymnastirio/",
-          "publishedAt": "2026-12-24T22:12:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26044454769003.jpg"
+          "title": "Χριστούγεννα 2026: Πού βρίσκεται ο Άγιος Βασίλης – Δείτε ζωντανά το ταξίδι του",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/xristougenna-2026-pou-vrisketai-o-agios-vasilis-deite-zontana-to-taksidi-tou/",
+          "publishedAt": "2026-12-25T05:49:12+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26332634631727-scaled.jpg"
         },
         {
-          "title": "Περού: Σε 64 ανήλθε ο αριθμός των νεκρών από την κατολίσθηση λάσπης",
-          "url": "https://www.ertnews.gr/eidiseis/perou-se-64-anilthe-o-arithmos-ton-nekron-apo-tin-katolisthisi-laspis/",
-          "publishedAt": "2026-12-24T21:54:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26357599399139-1.jpg"
+          "title": "Βενεζουέλα: Έως 34.800 οι νεκροί από τον διπλό σεισμό – Πενταπλάσιος ο απολογισμός από τα επίσημα στοιχεία",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/venezouela-eos-34-800-oi-nekroi-apo-ton-diplo-seismo-pentaplasios-o-apologismos-apo-ta-episima-stoixeia/",
+          "publishedAt": "2026-12-25T05:32:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26183769568554-1-768x432-1.jpg"
         }
       ],
-      "checkedAt": "2026-12-25T00:41:40.455220+00:00"
+      "checkedAt": "2026-12-25T07:06:00.106103+00:00"
     },
     {
       "id": "olympia",
       "items": [
+        {
+          "title": "Εις το γενέθλιον του Σωτήρος ημών Ιησού Χριστού: Αγίου Ιωάννου του Χρυσοστόμου",
+          "url": "https://www.olympia.gr/1676484/viral/eis-to-genethlion-toy-sotiros-imon-iisoy-christoy-agioy-ioannoy-toy-chrysostomoy-3/",
+          "publishedAt": "2026-12-25T07:00:07+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "«Επί γης ειρήνη» σε έναν κόσμο όπου παραβιάζεται ακόμη και το δίκαιο του πολέμου",
+          "url": "https://www.olympia.gr/1676887/apopsi/epi-gis-eirini-se-enan-kosmo-opoy-paraviazetai-akomi-kai-to-dikaio-toy-polemoy/",
+          "publishedAt": "2026-12-25T06:40:28+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Ραγδαίες εξελίξεις: Η Τουρκία στέλνει τους S-400 στην Ινδονησία",
+          "url": "https://www.olympia.gr/1676899/diethni/ragdaies-exelixeis-i-toyrkia-stelnei-toys-s-400-stin-indonisia/",
+          "publishedAt": "2026-12-25T06:20:48+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Γιατί γιορτάζουμε τα Χριστούγεννα στις 25 Δεκεμβρίου",
+          "url": "https://www.olympia.gr/1676456/viral/giati-giortazoyme-ta-christoygenna-stis-25-dekemvrioy-3/",
+          "publishedAt": "2026-12-25T06:00:57+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Τουρκία: Με το τραπέζι της Συνθήκης της Λωζάνης και αναφορές στο Κυπριακό η έκθεση διπλωματικής ιστορίας στην Άγκυρα",
+          "url": "https://www.olympia.gr/1676835/diethni/toyrkia-me-to-trapezi-tis-synthikis-tis-lozanis-kai-anafores-sto-kypriako-i-ekthesi-diplomatikis-istorias-stin-agkyra/",
+          "publishedAt": "2026-12-25T05:40:20+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Γεωπολιτική Πύλη της Ανατολικής Μεσογείου: Η υπονόμευση από την Τουρκία (Ρωσική Ανάλυση)",
+          "url": "https://www.olympia.gr/1676891/diethni/geopolitiki-pyli-tis-anatolikis-mesogeioy-i-yponomeysi-apo-tin-toyrkia-rosiki-analysi/",
+          "publishedAt": "2026-12-25T05:20:40+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Τα πρωτοσέλιδα των εφημερίδων σήμερα Παρασκευη των Χριστουγέννων",
+          "url": "https://www.olympia.gr/1676890/media/ta-protoselida-ton-efimeridon-simera-paraskeyi-ton-christoygennon/",
+          "publishedAt": "2026-12-25T05:00:10+00:00",
+          "thumbnail": ""
+        },
         {
           "title": "Χρόνια Πολλά: Καλά Χριστούγεννα απο το Olympia gr",
           "url": "https://www.olympia.gr/1676706/viral/chronia-polla-kala-christoygenna-apo-to-olympia-gr/",
@@ -218,55 +260,31 @@
           "url": "https://www.olympia.gr/1676881/apopsi/o-ekneyrismos-tis-toyrkias-gia-tin-kypriaki-entaxi-stin-ee/",
           "publishedAt": "2026-12-24T19:40:18+00:00",
           "thumbnail": ""
-        },
-        {
-          "title": "Κάλαντα στα μικρομάγαζα για να μαζέψουμε λεφτά αλλά ψώνια από τα Jumbo και τα πολυκαταστήματα",
-          "url": "https://www.olympia.gr/1676879/viral/kalanta-sta-mikromagaza-gia-na-mazepsoyme-lefta-alla-psonia-apo-ta-jumbo-kai-ta-polykatastimata/",
-          "publishedAt": "2026-12-24T19:20:31+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Last Christmas ή Άγια Νύχτα",
-          "url": "https://www.olympia.gr/1676700/viral/last-christmas-i-agia-nychta-5/",
-          "publishedAt": "2026-12-24T19:00:24+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Χαμός με τον Νικόλα Φαραντουρη στο Καλημέρα Ελλάδα: Έπαιξε στο αρμόνιο την μουσικη απο τον Νονό",
-          "url": "https://www.olympia.gr/1676876/politiki/chamos-me-ton-nikola-farantoyri-sto-kalimera-ellada-epaixe-sto-armonio-tin-moysiko-apo-ton-nono/",
-          "publishedAt": "2026-12-24T18:40:54+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Ποίηση: Το κοριτσάκι που το λέγανε ζωή",
-          "url": "https://www.olympia.gr/1676873/apopsi/poiisi-to-koritsaki-poy-to-legane-zoi/",
-          "publishedAt": "2026-12-24T18:20:02+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Η ιστορία του Δώρου Χριστουγέννων",
-          "url": "https://www.olympia.gr/1676702/viral/i-istoria-toy-doroy-christoygennon-5/",
-          "publishedAt": "2026-12-24T18:00:36+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Eastern Mediterranean Gateway Act  και ο ρόλος της Ελλάδας",
-          "url": "https://www.olympia.gr/1676872/apopsi/eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas/",
-          "publishedAt": "2026-12-24T17:40:10+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Οδεύουμε προς ανατροπή στο Σινα;",
-          "url": "https://www.olympia.gr/1676855/apopsi/odeyoyme-pros-anatropi-sto-sina/",
-          "publishedAt": "2026-12-24T17:20:39+00:00",
-          "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-25T00:41:40.731459+00:00"
+      "checkedAt": "2026-12-25T07:06:01.381470+00:00"
     },
     {
       "id": "onsports",
       "items": [
+        {
+          "title": "Παναθηναϊκός: Η απόλυτη κυριαρχία στο ΟΑΚΑ και το επιθετικό ρεκόρ του Νίστρουπ",
+          "url": "https://www.onsports.gr/themata/story/882269/panathinaikos-i-apolyti-kyriarxia-sto-oaka-kai-to-epithetiko-rekor-tou-nistroup",
+          "publishedAt": "2026-12-25T06:15:00+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/23/0eaf254e-panathinaikos.jpg?t=ATKQWZsaITJ6beVZ3W8WJg"
+        },
+        {
+          "title": "Τραγωδία στη Νότια Αφρική: Έξι νεκροί και 16 τραυματίες από κεραυνό σε ποδοσφαιρικό αγώνα",
+          "url": "https://www.onsports.gr/podosfairo/story/882391/tragodia-sti-notia-afriki-eksi-nekroi-kai-16-travmaties-apo-keravno-se-podosfairiko-agona",
+          "publishedAt": "2026-12-25T03:44:14+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/24/11e33ff9-b937c600-kenny-orr-ereiqjkzbfc-unsplash.jpg?t=uIrhE60mD7YhvDrxIlIrQw"
+        },
+        {
+          "title": "Έκανε μήνυση στον πατέρα του ο Ράφαελ Λεάο - Το ποσό που ζητάει",
+          "url": "https://www.onsports.gr/podosfairo/story/882392/sta-dikastiria-me-ton-patera-tou-o-rafael-leao-to-poso-pou-zitaei",
+          "publishedAt": "2026-12-25T00:23:12+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/08/27/7f879615-leao.jpg?t=OJfS5LtkrkumdWrRzhgjdQ"
+        },
         {
           "title": "ΚΑΕ Ηρακλής: «Ντροπιαστικός αποκλεισμός»",
           "url": "https://www.onsports.gr/basket/story/882394/kae-iraklis-ntropiastikos-apokleismos",
@@ -308,28 +326,10 @@
           "url": "https://www.onsports.gr/auto-moto/story/882378/ferrari-to-megalo-stoixima-tou-maranelo-kai-i-pagida-tou-xorner",
           "publishedAt": "2026-12-24T19:24:00+00:00",
           "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/24/e08be0ca-ferrariblogpanos.jpg?t=8_n8VakELv_kePXlOTumEg"
-        },
-        {
-          "title": "Ντιέγκο Μαραντόνα: Απόφαση 256 σελίδων για την ενοχή έξι κατηγορούμενων για το θάνατό του",
-          "url": "https://www.onsports.gr/podosfairo/story/882382/diegko-marantona-apofasi-256-selidon-gia-tin-enoxi-eksi-katigoroymenon-gia-to-thanato-tou",
-          "publishedAt": "2026-12-24T18:52:27+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/24/50df5421-63a32bdc-maradonatrial.jpg?t=a8uALhP0mTYiijE2DphHCw"
-        },
-        {
-          "title": "Παναθηναϊκός AKTOR: Από το αεροδρόμιο στο T-Center για... δίωρο βίντεο από τον Ζοτς (vid)",
-          "url": "https://www.onsports.gr/basket/euroleague/story/882393/panathinaikos-aktor-apo-to-aerodromio-sto-t-center-gia-dioro-vinteo-apo-ton-zots",
-          "publishedAt": "2026-12-24T18:34:48+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/24/d135e2c7-zots-odigies.jpg?t=oi5qInQLtvLdTciFVgLLVA"
-        },
-        {
-          "title": "Αντετοκούνμπο: «Κρατάμε αυτό το συναίσθημα και το μεταφέρουμε στο ματς με τους Σέλτικς»",
-          "url": "https://www.onsports.gr/basket/nba/story/882367/antetokoynmpo-kratame-afto-to-synaisthima-kai-to-metaferoume-sto-mats-me-tous-seltiks",
-          "publishedAt": "2026-12-24T18:19:21+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/24/87a0b854-1798109750963-742387311-giannisantetokounmpo.jpg?t=cJieEMfqZW2Do-1ld7RrNQ"
         }
       ],
-      "checkedAt": "2026-12-25T00:41:41.063020+00:00"
+      "checkedAt": "2026-12-25T07:06:01.757371+00:00"
     }
   ],
-  "savedAt": "2026-12-25T00:41:41.063032+00:00"
+  "savedAt": "2026-12-25T07:06:01.757383+00:00"
 }
