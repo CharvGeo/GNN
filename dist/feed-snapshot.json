@@ -64,11 +64,23 @@
           "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/i9-2.jpg"
         }
       ],
-      "checkedAt": "2026-12-26T22:07:45.154855+00:00"
+      "checkedAt": "2026-12-27T01:41:52.136034+00:00"
     },
     {
       "id": "naftemporiki",
       "items": [
+        {
+          "title": "Τραυματισμοί αστυνομικών κατά την αντικυβερνητική συγκέντρωση στο Τελ Αβίβ",
+          "url": "https://www.naftemporiki.gr/kosmos/2208509/traymatismoi-astynomikon-kata-tin-antikyvernitiki-sygkentrosi-sto-tel-aviv/?utm_source=rss&utm_medium=rss&utm_campaign=traymatismoi-astynomikon-kata-tin-antikyvernitiki-sygkentrosi-sto-tel-aviv",
+          "publishedAt": "2026-12-26T22:23:32+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Η εταιρεία που δίνει «Εντολή Απαγόρευσης Εργασίας» στους υπαλλήλους της – Σε μπελάδες όσοι συνεχίσουν να κάνουν τη δουλειά τους",
+          "url": "https://www.naftemporiki.gr/kosmos/2208508/i-etaireia-poy-dinei-entoli-apagoreysis-ergasias-stoys-ypalliloys-tis-se-mpelades-osoi-synechisoyn-na-kanoyn-ti-doyleia-toys/?utm_source=rss&utm_medium=rss&utm_campaign=i-etaireia-poy-dinei-entoli-apagoreysis-ergasias-stoys-ypalliloys-tis-se-mpelades-osoi-synechisoyn-na-kanoyn-ti-doyleia-toys",
+          "publishedAt": "2026-12-26T22:12:04+00:00",
+          "thumbnail": ""
+        },
         {
           "title": "Βραζιλία: Οι μπουκάλες οξυγόνου φούντωσαν την φωτια σε γηροκομείο – 14 νεκροί",
           "url": "https://www.naftemporiki.gr/kosmos/2208505/vrazilai-oi-mpoykales-oxygonoy-foyntosan-tin-fotia-se-girokomeio-14-nekroi/?utm_source=rss&utm_medium=rss&utm_campaign=vrazilai-oi-mpoykales-oxygonoy-foyntosan-tin-fotia-se-girokomeio-14-nekroi",
@@ -116,87 +128,75 @@
           "url": "https://www.naftemporiki.gr/society/2208484/i-velona-vrethike-kollimeni-sta-140-chlm-ora-o-15chronos-odigos-paleyei-gia-tin-zoi-toy/?utm_source=rss&utm_medium=rss&utm_campaign=i-velona-vrethike-kollimeni-sta-140-chlm-ora-o-15chronos-odigos-paleyei-gia-tin-zoi-toy",
           "publishedAt": "2026-12-26T19:03:10+00:00",
           "thumbnail": ""
-        },
-        {
-          "title": "Bloomberg: Ένα ελληνικό νησί στην πεντάδα των κορυφαίων προορισμών για το 2027",
-          "url": "https://www.naftemporiki.gr/finance/economy/2208463/bloomberg-ena-elliniko-nisi-stin-pentada-ton-koryfaion-proorismon-gia-to-2027/?utm_source=rss&utm_medium=rss&utm_campaign=bloomberg-ena-elliniko-nisi-stin-pentada-ton-koryfaion-proorismon-gia-to-2027",
-          "publishedAt": "2026-12-26T19:00:39+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Παρίσι: Πέταξε τα δίδυμα από το παράθυρο, οταν δεν κατάφερε να πετάξει την πρώην σύντροφό του",
-          "url": "https://www.naftemporiki.gr/kosmos/2208474/parisi-petaxe-ta-didyma-apo-to-parathyro-otan-den-katafere-na-petaxei-tin-proin-syntrofo-toy/?utm_source=rss&utm_medium=rss&utm_campaign=parisi-petaxe-ta-didyma-apo-to-parathyro-otan-den-katafere-na-petaxei-tin-proin-syntrofo-toy",
-          "publishedAt": "2026-12-26T18:41:09+00:00",
-          "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-26T22:07:45.418094+00:00"
+      "checkedAt": "2026-12-27T01:41:52.264241+00:00"
     },
     {
       "id": "ert",
       "items": [
         {
-          "title": "Κέλλυ: Το δικαίωμα στην ελεύθερη βοσκή",
-          "url": "https://www.ertnews.gr/eidiseis/kelly-to-dikaioma-stin-eleytheri-voski/",
-          "publishedAt": "2026-12-26T21:49:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/kelly-1.jpg"
+          "title": "Αυστρία: Αυτοκίνητο έπεσε σε ορμητικό ποτάμι – Από θαύμα σώθηκε η 30χρονη οδηγός",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/aystria-aytokinito-epese-se-ormitiko-potami-apo-thayma-sothike-i-30xroni-odigos/",
+          "publishedAt": "2026-12-27T01:33:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/stigmiotypo-othonis-2026-12-27-032634.png"
         },
         {
-          "title": "Ισραήλ: Νέα αντικυβερνητική διαδήλωση υπέρ του Νετανιάχου στο Τελ Αβίβ – Ένταση και επεισόδια, 13 αστυνομικοί τραυματίες",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/israil-nea-antikyvernitiki-diadilosi-yper-tou-netaniaxou-sto-tel-aviv-entasi-kai-epeisodia-13-astynomikoi-traymaties/",
-          "publishedAt": "2026-12-26T21:30:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/afp-20261226-e3fg2ym-v1-highres-israelpolitcsprotest-scaled.jpg"
+          "title": "Πρόσβαση σε δεδομένα πελατών από τη νέα κυβερνοεπίθεση στον Σκλαβενίτη – Προσοχή σε παραπλανητικά μηνύματα",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/prosvasi-se-dedomena-pelaton-apo-ti-nea-kyvernoepithesi-ston-sklaveniti-prosoxi-se-paraplanitika-minymata/",
+          "publishedAt": "2026-12-27T01:17:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/cyberattack-kivernoepithesi-unsplash-scaled-1.jpg"
         },
         {
-          "title": "Νότιο Σουδάν: Στρατιωτικό ελικόπτερο που μετέφερε τραυματίες εξερράγη στον αέρα – Νεκροί και οι 15 επιβαίνοντες",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/notio-soudan-stratiotiko-elikoptero-pou-metefere-traymaties-ekserragi-ston-aera-nekroi-kai-oi-15-epivainontes/",
-          "publishedAt": "2026-12-26T21:12:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26117532754716.jpg"
+          "title": "Στα βήματα της Αργεντινής η Κολομβία: Περικοπές 40% στις κρατικές δαπάνες ανακοίνωσε ο Αμπελάρδο ντε λα Εσπριέγια",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/sta-vimata-tis-argentinis-i-kolomvia-perikopes-40-stis-kratikes-dapanes-anakoinose-o-ampelardo-nte-la-espriegia/",
+          "publishedAt": "2026-12-27T01:00:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/asregia.jpg"
         },
         {
-          "title": "ΗΠΑ: Άνδρας μαχαίρωσε και σκότωσε μια γυναίκα και τρία παιδιά στη Φλόριντα",
-          "url": "https://www.ertnews.gr/eidiseis/ipa-andras-maxairose-kai-skotose-mia-gynaika-kai-tria-paidia-sti-florinta/",
-          "publishedAt": "2026-12-26T20:56:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/florida-dolofonia.jpg"
+          "title": "Νέα Σμύρνη: Συναγερμός για την εξαφάνιση δύο ανήλικων κοριτσιών από δομή προστασίας",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/nea-smyrni-synagermos-gia-tin-eksafanisi-dyo-anilikon-koritsion-apo-domi-prostasias/",
+          "publishedAt": "2026-12-27T00:43:15+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/hamogelo-768x558-1.jpg"
         },
         {
-          "title": "Οι ΗΠΑ μετέφεραν 20 αεροσκάφη ανεφοδιασμού στη Φλόριντα ενώ φουντώνουν οι φήμες για επέμβαση στην Κούβα",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/oi-ipa-meteferan-20-aeroskafi-anefodiasmou-sti-florinta-eno-fountonoun-oi-fimes-gia-epemvasi-stin-kouva/",
-          "publishedAt": "2026-12-26T20:38:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26051850757912-scaled.jpg"
+          "title": "Ραφήνα: Αποκαταστάθηκε η κυκλοφορία των οχημάτων στην οδό Ημέρου Πεύκου",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/rafina-apokatastathike-i-kykloforia-ton-oximaton-stin-odo-imerou-peykou/",
+          "publishedAt": "2026-12-27T00:26:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/troxaia-astynomia-768x512-1.jpg"
         },
         {
-          "title": "Χαλ – Λίβερπουλ 1-1: Ο Τζολάκης κατέβασε… ρολά και οι «τίγρεις» έμειναν όρθιες απέναντι στο φαβορί",
-          "url": "https://www.ertnews.gr/athlitismos/xal-liverpoul-1-1-o-tzolakis-katevase-rola-kai-oi-tigreis-emeinan-orthies-apenanti-sto-favori/",
-          "publishedAt": "2026-12-26T20:21:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/afp-20261226-e3fd27m-v1-highres-fblengprhullliverpool-scaled.jpg"
+          "title": "Ουκρανία: Στο σκοτάδι το Ντνίπρο μετά από ρωσικό πλήγμα σε ενεργειακές υποδομές",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/oukrania-sto-skotadi-to-ntnipro-meta-apo-rosiko-pligma-se-energeiakes-ypodomes/",
+          "publishedAt": "2026-12-27T00:10:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap25309274914593-scaled-1.jpg"
         },
         {
-          "title": "Λίβανος: Ισραηλινό πλήγμα με στόχο τον αρχηγό του γενικού επιτελείου της Χεζμπολάχ",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/livanos-israilino-pligma-me-stoxo-ton-arxigo-tou-genikou-epiteleiou-tis-xezmpolax/",
-          "publishedAt": "2026-12-26T20:06:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/afp-20261226-e3fg6zq-v1-jpeg-fireinaflatsouthofbeirutfollowingisraelistrike.jpg"
+          "title": "Αυστραλίας Μακάριος: Το αληθινό μέτρο της πνευματικής μας ωριμότητος δεν είναι μόνον το πόσο προσευχόμαστε, αλλά και το πόσο συγχωρούμε",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/aystralias-makarios-to-alithino-metro-tis-pneymatikis-mas-orimotitos-den-einai-monon-to-poso-proseyxomaste-alla-kai-to-poso-sygxoroume/",
+          "publishedAt": "2026-12-26T23:54:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/mainst-nicholas-10-1024x684-1.jpg"
         },
         {
-          "title": "Κακοκαιρία: Πλημμύρες και καταιγίδες στην Εύβοια – Προειδοποίηση για επικίνδυνα φαινόμενα στην Κρήτη",
-          "url": "https://www.ertnews.gr/eidiseis/ellada/kakokairia-plimmyres-kai-kataigides-stin-eyvoia-proeidopoiisi-gia-epikindyna-fainomena-stin-kriti/",
-          "publishedAt": "2026-12-26T19:50:10+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/5470354-scaled.jpg"
+          "title": "Ισραήλ: Αντικυβερνητική διαδήλωση με επεισόδια,  τραυματισμούς και συλλήψεις – Το Συμβούλιο Εθνικής Ασφαλείας συγκαλεί σήμερα ο Αϊζενκοτ",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/israil-antikyvernitiki-diadilosi-me-epeisodia-traymatismous-kai-syllipseis-to-symvoulio-ethnikis-asfaleias-sygkalei-simera-o-aizenkot/",
+          "publishedAt": "2026-12-26T23:37:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap26360760612942-scaled.jpg"
         },
         {
-          "title": "Πολωνία: Ο στρατός αναφέρει παραβίαση του εναέριου χώρου από ρωσικό drone",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/polonia-o-stratos-anaferei-paraviasi-tou-enaeriou-xorou-apo-rosiko-drone/",
-          "publishedAt": "2026-12-26T19:35:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/ap25254239750106.jpg"
+          "title": "Προβλήματα στο οδικό δίκτυο της Αττικής λόγω κακοκαιρίας – Πού έχει διακοπεί η κυκλοφορία των οχημάτων",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/provlimata-sto-odiko-diktyo-tis-attikis-logo-kakokairias-pou-exei-diakopei-i-kykloforia-ton-oximaton/",
+          "publishedAt": "2026-12-26T23:20:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/6922042-scaled-1.jpg"
         },
         {
-          "title": "Γαλλία: Προφυλακίστηκε ο άνδρας που πέταξε από το παράθυρο τα δίδυμα βρέφη της πρώην συντρόφου του",
-          "url": "https://www.ertnews.gr/eidiseis/gallia-profylakistike-o-andras-pou-petakse-apo-to-parathyro-ta-didyma-vrefi-tis-proin-syntrofou-tou/",
-          "publishedAt": "2026-12-26T19:18:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/afp-20261223-e3bx2gw-v4-highres-francecrimeassault-1024x683-2.jpg"
+          "title": "Νιούκαστλ – Μάντσεστερ Σίτι 1-2: Απέδρασε από το «Σεντ Τζέιμς Παρκ» και παραμένει στο κατόπι της Άρσεναλ",
+          "url": "https://www.ertnews.gr/athlitismos/nioukastl-mantsester-siti-1-2-apedrase-apo-to-sent-tzeims-park-kai-paramenei-sto-katopi-tis-arsenal/",
+          "publishedAt": "2026-12-26T23:03:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/afp-20261226-e3fe2cc-v1-highres-fblengprnewcastlemancity-scaled.jpg"
         }
       ],
-      "checkedAt": "2026-12-26T22:07:46.558547+00:00"
+      "checkedAt": "2026-12-27T01:41:53.067051+00:00"
     },
     {
       "id": "olympia",
@@ -262,11 +262,23 @@
           "thumbnail": ""
         }
       ],
-      "checkedAt": "2026-12-26T22:07:46.756207+00:00"
+      "checkedAt": "2026-12-27T01:41:53.270244+00:00"
     },
     {
       "id": "onsports",
       "items": [
+        {
+          "title": "Παπαδάκης: «Πολύ καλή ομάδα ο Άρης, χρειάζεται συγκέντρωση 40 λεπτά»",
+          "url": "https://www.onsports.gr/basket/basket-league/story/882480/papadakis-poly-kali-omada-o-aris-xreiazetai-sygkentrosi-40-lepta",
+          "publishedAt": "2026-12-26T21:53:44+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/26/dff46747-5510143.jpg?t=lyra2HAdxE7KY6JjA7FB3A"
+        },
+        {
+          "title": "Μπαρτσελόνα: Συνάντηση Λαπόρτα - Μπαλντέ για το μέλλον του, στο προσκήνιο η Λίβερπουλ",
+          "url": "https://www.onsports.gr/podosfairo/story/882486/bartselona-synantisi-laporta-balnte-gia-to-mellon-tou-sto-proskinio-i-liverpoul",
+          "publishedAt": "2026-12-26T21:21:00+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/26/ap26329727428862.jpg?t=okcIcvrz998ZDuAprDvP6A"
+        },
         {
           "title": "Ορμή, «δίψα» και… μάτι που γυαλίζει!",
           "url": "https://www.onsports.gr/opinion/story/882495/ormi-dipsa-kai-mati-pou-gyalizei",
@@ -314,22 +326,10 @@
           "url": "https://www.onsports.gr/basket/basket-league/story/882492/olympiakos-stin-ellada-o-tzorntan-loint---ypografei-gia-2-5-xronia",
           "publishedAt": "2026-12-26T18:25:03+00:00",
           "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/26/e36e1217-6936602.jpg?t=XUCbsFcFl9tszjF5nBOqjA"
-        },
-        {
-          "title": "Από τις υποσχέσεις στις απαιτήσεις: Ο Παναθηναϊκός άλλαξε επίπεδο και πλέον κοιτάζει ψηλότερα",
-          "url": "https://www.onsports.gr/themata/story/882484/apo-tis-yposxeseis-stis-apaitiseis-o-panathinaikos-allakse-epipedo-kai-pleon-koitazei-psilotera",
-          "publishedAt": "2026-12-26T18:10:00+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/26/5d90ebfa-panathinaikos.jpg?t=hb4CzPG9WyKyZnxxNh4BsQ"
-        },
-        {
-          "title": "Παναθηναϊκός: Νέα εντυπωσιακά πλάνα από τον Βοτανικό (Video)",
-          "url": "https://www.onsports.gr/podosfairo/superleague/story/882489/panathinaikos-nea-entyposiaka-plana-apo-ton-votaniko-video",
-          "publishedAt": "2026-12-26T17:38:26+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/12/26/0c1ff55d-ipoundiiiiiiiiii-iiiiii-2026-12-26-193405.jpg?t=sb-5BImqzjhI4HHeZGbAqg"
         }
       ],
-      "checkedAt": "2026-12-26T22:07:47.069915+00:00"
+      "checkedAt": "2026-12-27T01:41:53.368013+00:00"
     }
   ],
-  "savedAt": "2026-12-26T22:07:47.069930+00:00"
+  "savedAt": "2026-12-27T01:41:53.368026+00:00"
 }
