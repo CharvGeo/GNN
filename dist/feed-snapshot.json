@@ -4,6 +4,54 @@
       "id": "kathimerini",
       "items": [
         {
+          "title": "Εορτολόγιο: Ποιοι γιορτάζουν σήμερα 2 Ιανουαρίου",
+          "url": "https://www.kathimerini.gr/eortologio/564678598/eortologio-poioi-giortazoyn-simera-2-ianoyarioy/",
+          "publishedAt": "2027-01-02T00:00:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/2._1.jpg"
+        },
+        {
+          "title": "ΗΠΑ και Ισραήλ χτυπούν ξανά το Ιράν",
+          "url": "https://www.kathimerini.gr/world/564688804/ipa-kai-israil-chtypoyn-xana-to-iran/",
+          "publishedAt": "2027-01-01T23:18:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2024-04-13T233805Z_2142744282_RC2Z57A3F5S8_RTRMADP_3_ISRAEL-PALESTINIANS-IRAN.jpg"
+        },
+        {
+          "title": "Τα μεγάλα εικαστικά ραντεβού",
+          "url": "https://www.kathimerini.gr/culture/564685513/ta-megala-eikastika-rantevoy/",
+          "publishedAt": "2027-01-01T21:58:32+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/59099cb1187ec0d4d920e40c8ece4ddf_David-Hockney-Tate-Britain.jpg"
+        },
+        {
+          "title": "Η Anthropic ζητά συγγνώμη για την κοινοποίηση δεδομένων χρηστών του Claude",
+          "url": "https://www.kathimerini.gr/world/564688795/i-anthropic-zita-syggnomi-gia-tin-koinopoiisi-dedomenon-christon-toy-claude/",
+          "publishedAt": "2027-01-01T21:45:47+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2026-11-20T162730Z_1513231009_RC22ROAXJOU7_RTRMADP_3_ANTHROPIC-IPO-GREENSHOE-scaled-1.jpg"
+        },
+        {
+          "title": "Ετος Μανόλη Ανδρόνικου το 2027",
+          "url": "https://www.kathimerini.gr/culture/564685528/etos-manoli-andronikoy-to-2027/",
+          "publishedAt": "2027-01-01T21:33:05+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/5d22f47e309eaf595c3f65e59b1e4fad_Stigmiotupo-othones-2026-12-30-19.39.44.jpg"
+        },
+        {
+          "title": "Πόσο άλλαξε η ζωή με την Τεχνητή Νοημοσύνη; Η Google κάνει απολογισμό",
+          "url": "https://www.kathimerini.gr/life/technology/564688792/poso-allaxe-i-zoi-me-tin-techniti-noimosyni-i-google-kanei-apologismo/",
+          "publishedAt": "2027-01-01T21:12:00+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/c5-26.jpg"
+        },
+        {
+          "title": "Οι καταθέσεις των επιχειρήσεων αυξήθηκαν κατά 15,3 δισ. στο 11μηνο",
+          "url": "https://www.kathimerini.gr/economy/business/564685741/oi-katatheseis-ton-epicheiriseon-ayxithikan-kata-15-3-dis-sto-11mino/",
+          "publishedAt": "2027-01-01T20:57:28+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/5da4aada21d0ba855f31a83e3af64766_KhA7-1.jpg"
+        },
+        {
+          "title": "Κολομβία: Ο στρατός βομβάρδισε θέσεις διακινητών ναρκωτικών – 29 νεκροί",
+          "url": "https://www.kathimerini.gr/world/564688786/kolomvia-o-stratos-vomvardise-theseis-diakiniton-narkotikon-29-nekroi/",
+          "publishedAt": "2027-01-01T20:42:33+00:00",
+          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/Ivan__ordisco__-2.jpg"
+        },
+        {
           "title": "Top Talents 2027: Δέκα Eλληνες κάτω των 18 ετών που ξεχωρίζουν",
           "url": "https://www.kathimerini.gr/athletics/564688780/top-talents-2027-deka-ellines-kato-ton-18-eton-poy-xechorizoyn/",
           "publishedAt": "2027-01-01T20:30:00+00:00",
@@ -14,193 +62,163 @@
           "url": "https://www.kathimerini.gr/world/564687784/pethane-sta-32-toy-choris-diathiki-machi-gia-tin-perioysia-toy-disekatommyrioychoy-idryti-tis-ondo/",
           "publishedAt": "2027-01-01T20:15:08+00:00",
           "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/Screenshot_11-1.png"
-        },
-        {
-          "title": "Εκρηξη φορτηγού στη Νέα Υόρκη – Οκτώ τραυματίες",
-          "url": "https://www.kathimerini.gr/world/564688375/ekrixi-fortigoy-sti-nea-yorki-okto-traymaties/",
-          "publishedAt": "2027-01-01T20:00:00+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/Screenshot_2027-01-01_at_9.49.12_PM.png"
-        },
-        {
-          "title": "Ανάλυση CNN: O Νετανιάχου θέλει να ρίξει την κυβέρνηση που τον έδιωξε από την εξουσία",
-          "url": "https://www.kathimerini.gr/world/564687715/analysi-cnn-o-netaniachoy-thelei-na-rixei-tin-kyvernisi-poy-ton-edioxe-apo-tin-exoysia/",
-          "publishedAt": "2027-01-01T19:43:01+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2026-12-30T131058Z_2082357183_RC2VFPAS8F66_RTRMADP_3_ISRAEL-PROTESTS-scaled-1.jpg"
-        },
-        {
-          "title": "Θα επιστρέψει ο Ερντογάν στο Νταβός;",
-          "url": "https://www.kathimerini.gr/world/564687685/tha-epistrepsei-o-erntogan-sto-ntavos/",
-          "publishedAt": "2027-01-01T19:28:38+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2026-11-11T110434Z_947723350_RC2NLOACKD16_RTRMADP_3_CLIMATE-COP31-scaled-1.jpg"
-        },
-        {
-          "title": "Αμερικανικές μυστικές υπηρεσίες: Κινεζική βοήθεια στην ανάπτυξη drones σε Κούβα – Νικαράγουα",
-          "url": "https://www.kathimerini.gr/world/564687616/amerikanikes-mystikes-ypiresies-kineziki-voitheia-stin-anaptyxi-drones-se-koyva-nikaragoya/",
-          "publishedAt": "2027-01-01T19:12:35+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2027-01-01T160403Z_1719910466_RC2SJPA1PA02_RTRMADP_3_CUBA-CRISIS-scaled-1.jpg"
-        },
-        {
-          "title": "Οκτώ στους δέκα εργοδότες δεν βρίσκουν το κατάλληλο προσωπικό",
-          "url": "https://www.kathimerini.gr/economy/564685693/okto-stoys-deka-ergodotes-den-vriskoyn-to-katallilo-prosopiko/",
-          "publishedAt": "2027-01-01T18:57:11+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2026/12/7937ba3ee6f872415fa8fbd847b3d521_stelekheshutterstoc485614327-1.jpg"
-        },
-        {
-          "title": "Τραγωδία στην Ινδία: 72 νεκροί από τη χιονοστιβάδα στο Κασμίρ",
-          "url": "https://www.kathimerini.gr/world/564687790/tragodia-stin-india-72-nekroi-apo-ti-chionostivada-sto-kasmir/",
-          "publishedAt": "2027-01-01T18:41:00+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2026-12-31T095948Z_604494464_RC2XIPAV44W1_RTRMADP_3_ASIA-WEATHER-INDIA-scaled.jpg"
-        },
-        {
-          "title": "Επικοινωνία Τραμπ – Αϊζενκοτ για το Ιράν – Στο «τραπέζι» νέα πλήγματα",
-          "url": "https://www.kathimerini.gr/world/564687763/epikoinonia-tramp-aizenkot-gia-to-iran-sto-trapezi-nea-pligmata/",
-          "publishedAt": "2027-01-01T18:23:11+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/2026-12-28T100040Z_251165630_HP1EMCM1REK0L_RTRMADP_3_USA-TRUMP-scaled-1.jpg"
-        },
-        {
-          "title": "Βιέννη: Αντιδράσεις για τον Ρώσο μαέστρο στην πρωτοχρονιάτικη συναυλία",
-          "url": "https://www.kathimerini.gr/world/564687745/vienni-antidraseis-gia-ton-roso-maestro-stin-protochroniatiki-synaylia/",
-          "publishedAt": "2027-01-01T18:19:29+00:00",
-          "thumbnail": "https://www.kathimerini.gr/wp-content/uploads/2027/01/987044542_1246509654444218_246731678342163771_n-scaled-1.jpg"
         }
       ],
-      "checkedAt": "2027-01-01T20:34:12.827385+00:00"
+      "checkedAt": "2027-01-02T01:36:53.762676+00:00"
     },
     {
       "id": "naftemporiki",
       "items": [
         {
+          "title": "Οι ΗΠΑ και το Ισραήλ βομβαρδίζουν ξανά το Ιράν – Σειρήνες στο Τελ Αβίβ, έκλεισε το Μπεν Γκουριόν",
+          "url": "https://www.naftemporiki.gr/kosmos/2210741/oi-ipa-kai-to-israil-vomvardizoyn-xana-to-iran/?utm_source=rss&utm_medium=rss&utm_campaign=oi-ipa-kai-to-israil-vomvardizoyn-xana-to-iran",
+          "publishedAt": "2027-01-01T23:34:49+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Κολομβία: 29 νεκροί από στρατιωτική επιδρομή κατά οργάνωσης διακίνησης ναρκωτικών",
+          "url": "https://www.naftemporiki.gr/kosmos/2210740/kolomvia-29-nekroi-apo-stratiotiki-epidromi-kata-organosis-diakinisis-narkotikon/?utm_source=rss&utm_medium=rss&utm_campaign=kolomvia-29-nekroi-apo-stratiotiki-epidromi-kata-organosis-diakinisis-narkotikon",
+          "publishedAt": "2027-01-01T21:59:57+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Νέα Υόρκη: Στους 8 οι τραυματίες από την έκρηξη του φορτηγού στο Μανχάταν",
+          "url": "https://www.naftemporiki.gr/kosmos/2210739/nea-yorki-stoys-8-oi-traymaties-apo-tin-ekrixi-toy-fortigoy-sto-manchatan/?utm_source=rss&utm_medium=rss&utm_campaign=nea-yorki-stoys-8-oi-traymaties-apo-tin-ekrixi-toy-fortigoy-sto-manchatan",
+          "publishedAt": "2027-01-01T21:50:11+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "WSJ: Ο Τραμπ ζυγίζει νέο χτύπημα στην Κούβα",
+          "url": "https://www.naftemporiki.gr/kosmos/2210738/wsj-o-tramp-zygizei-neo-chtypima-stin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=wsj-o-tramp-zygizei-neo-chtypima-stin-koyva",
+          "publishedAt": "2027-01-01T21:43:30+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Ουκρανία: Έληξε η Πρωτοχρονιάτικη εκεχειρία, άρχισαν οι συναγερμοί για πυραυλικές επιθέσεις",
+          "url": "https://www.naftemporiki.gr/kosmos/2210735/oykrania-elixe-i-protochroniatiki-ekecheiria-archisan-oi-synagermoi-gia-pyraylikes-epitheseis/?utm_source=rss&utm_medium=rss&utm_campaign=oykrania-elixe-i-protochroniatiki-ekecheiria-archisan-oi-synagermoi-gia-pyraylikes-epitheseis",
+          "publishedAt": "2027-01-01T21:34:07+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Ουγγαρία: Αγρυπνία για την 9χρονη Ρομά που δολοφονήθηκε μπροστά στα μάτια των γονιών της",
+          "url": "https://www.naftemporiki.gr/kosmos/2210733/oyggaria-agrypnia-gia-ti-dolofonia-tis-9chronis-roma-mprosta-sta-matia-ton-gonion-tis/?utm_source=rss&utm_medium=rss&utm_campaign=oyggaria-agrypnia-gia-ti-dolofonia-tis-9chronis-roma-mprosta-sta-matia-ton-gonion-tis",
+          "publishedAt": "2027-01-01T21:18:51+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "«Συνεχίζουν» γρίπη και κορωνοϊός – Σε πολύ υψηλά επίπεδα το ιικό φορτίο στα λύματα",
+          "url": "https://www.naftemporiki.gr/health/2210729/synechizoyn-gripi-kai-koronoios-se-poly-ypsila-epipeda-to-iiko-fortio-sta-lymata/?utm_source=rss&utm_medium=rss&utm_campaign=synechizoyn-gripi-kai-koronoios-se-poly-ypsila-epipeda-to-iiko-fortio-sta-lymata",
+          "publishedAt": "2027-01-01T21:11:11+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Πειραιάς: Υπό έλεγχο πυρκαγιά σε διαμέρισμα – Στο νοσοκομείο μια γυναίκα με αναπνευστικά προβλήματα",
+          "url": "https://www.naftemporiki.gr/society/2210726/peiraias-ypo-elegcho-pyrkagia-se-diamerisma-sto-nosokomeio-mia-gynaika-me-anapneystika-provlimata/?utm_source=rss&utm_medium=rss&utm_campaign=peiraias-ypo-elegcho-pyrkagia-se-diamerisma-sto-nosokomeio-mia-gynaika-me-anapneystika-provlimata",
+          "publishedAt": "2027-01-01T20:58:35+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Η Βρετανία αποσύρει προσωρινά τους διπλωμάτες από την Τεχεράνη υπό τον φόβο νέων αμερικανικών πληγμάτων",
+          "url": "https://www.naftemporiki.gr/kosmos/2210725/i-vretania-aposyrei-prosorina-toys-diplomates-apo-tin-techerani-ypo-ton-fovo-neon-amerikanikon-pligmaton/?utm_source=rss&utm_medium=rss&utm_campaign=i-vretania-aposyrei-prosorina-toys-diplomates-apo-tin-techerani-ypo-ton-fovo-neon-amerikanikon-pligmaton",
+          "publishedAt": "2027-01-01T20:34:29+00:00",
+          "thumbnail": ""
+        },
+        {
           "title": "Κως: Σοβαρό τροχαίο με 4 νεαρούς τα ξημερώματα της Πρωτοχρονιάς – Στην Κρήτη διεκομίσθη ο ένας, σοβαρά τραυματίας",
           "url": "https://www.naftemporiki.gr/society/2210724/kos-sovaro-trochaio-me-4-nearoys-ta-ximeromata-tis-protochronias-stin-kriti-diekomisthi-o-enas-sovara-traymatias/?utm_source=rss&utm_medium=rss&utm_campaign=kos-sovaro-trochaio-me-4-nearoys-ta-ximeromata-tis-protochronias-stin-kriti-diekomisthi-o-enas-sovara-traymatias",
           "publishedAt": "2027-01-01T20:19:02+00:00",
           "thumbnail": ""
-        },
-        {
-          "title": "Axios: Τηλεφωνική επικοινωνία Τραμπ – Άιζενκοτ για το Ιράν – Πρωτοχρονιάτικη σύσκεψη στον Λευκό Οίκο",
-          "url": "https://www.naftemporiki.gr/kosmos/2210723/axios-tilefoniki-epikoinonia-tramp-aizenkot-gia-to-iran-protochroniatiki-syskepsi-ston-leyko-oiko/?utm_source=rss&utm_medium=rss&utm_campaign=axios-tilefoniki-epikoinonia-tramp-aizenkot-gia-to-iran-protochroniatiki-syskepsi-ston-leyko-oiko",
-          "publishedAt": "2027-01-01T19:58:58+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Πυργετός Τεμπών: Νεκρή ηλικιωμένη μετά από φωτιά σε διπλοκατοικία",
-          "url": "https://www.naftemporiki.gr/society/2210718/pyrgetos-tempon-soros-ilikiomenis-entopistike-meta-apo-fotia-se-diplokatoikia/?utm_source=rss&utm_medium=rss&utm_campaign=pyrgetos-tempon-soros-ilikiomenis-entopistike-meta-apo-fotia-se-diplokatoikia",
-          "publishedAt": "2027-01-01T19:19:36+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Αυξήσεις, φοροελαφρύνσεις και νέο στεγαστικό πρόγραμμα – Το «πρόγραμμα» του Ιανουαρίου",
-          "url": "https://www.naftemporiki.gr/finance/economy/2210716/ayxiseis-foroelafrynseis-kai-neo-stegastiko-programma-to-programma-toy-ianoyarioy/?utm_source=rss&utm_medium=rss&utm_campaign=ayxiseis-foroelafrynseis-kai-neo-stegastiko-programma-to-programma-toy-ianoyarioy",
-          "publishedAt": "2027-01-01T19:00:19+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Βενεζουέλα: Σε διαδηλώσεις καλεί η Ματσάδο και ζητά εκλογές",
-          "url": "https://www.naftemporiki.gr/kosmos/2210714/venezoyela-se-diadiloseis-kalei-i-matsado-i-opoia-zita-ekloges/?utm_source=rss&utm_medium=rss&utm_campaign=venezoyela-se-diadiloseis-kalei-i-matsado-i-opoia-zita-ekloges",
-          "publishedAt": "2027-01-01T18:34:23+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Νέα Υόρκη: Έκρηξη σε όχημα στο Μανχάταν – Τρεις τραυματίες",
-          "url": "https://www.naftemporiki.gr/kosmos/2210707/nea-yorki-ekrixi-se-ochima-sto-manchatan-treis-traymaties/?utm_source=rss&utm_medium=rss&utm_campaign=nea-yorki-ekrixi-se-ochima-sto-manchatan-treis-traymaties",
-          "publishedAt": "2027-01-01T17:57:54+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Αγορές: Το καμπανάκι του 5% που χτύπησε για το νέο έτος – «Κάποια στιγμή κάτι θα σπάσει»",
-          "url": "https://www.naftemporiki.gr/finance/markets/2210628/agores-to-kampanaki-toy-5-poy-chtypise-gia-to-neo-etos-kapoia-stigmi-kati-tha-spasei/?utm_source=rss&utm_medium=rss&utm_campaign=agores-to-kampanaki-toy-5-poy-chtypise-gia-to-neo-etos-kapoia-stigmi-kati-tha-spasei",
-          "publishedAt": "2027-01-01T17:57:22+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Καλλιθέα: Φωτιά σε διαμέρισμα – Απεγκλωβίστηκαν 5 άτομα",
-          "url": "https://www.naftemporiki.gr/society/2210705/kallithea-fotia-se-diamerisma-ereynes-gia-tychon-egklovismenoys/?utm_source=rss&utm_medium=rss&utm_campaign=kallithea-fotia-se-diamerisma-ereynes-gia-tychon-egklovismenoys",
-          "publishedAt": "2027-01-01T17:35:58+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσκέλια και ετοιμάζει νέες προτάσεις",
-          "url": "https://www.naftemporiki.gr/sports/2210703/i-pari-thelei-na-desei-ntempele-kai-kvaratskelia-kai-etoimazei-nees-protaseis/?utm_source=rss&utm_medium=rss&utm_campaign=i-pari-thelei-na-desei-ntempele-kai-kvaratskelia-kai-etoimazei-nees-protaseis",
-          "publishedAt": "2027-01-01T17:26:48+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Στον Πόντο η Πρωτοχρονιά αργεί 13 μέρες – Το έθιμο που δεν έσβησε ο ξεριζωμός",
-          "url": "https://www.naftemporiki.gr/society/2210699/ston-ponto-i-protochronia-argei-13-meres-to-ethimo-poy-den-esvise-o-xerizomos/?utm_source=rss&utm_medium=rss&utm_campaign=ston-ponto-i-protochronia-argei-13-meres-to-ethimo-poy-den-esvise-o-xerizomos",
-          "publishedAt": "2027-01-01T17:05:57+00:00",
-          "thumbnail": ""
         }
       ],
-      "checkedAt": "2027-01-01T20:34:13.516216+00:00"
+      "checkedAt": "2027-01-02T01:36:54.081946+00:00"
     },
     {
       "id": "ert",
       "items": [
         {
-          "title": "ΗΠΑ: Ο Μάικ Γουόλτς νέος εκπρόσωπος του Λευκού Οίκου, ενώ ο Τραμπ εξετάζει κλιμάκωση σε Κούβα και Ιράν",
-          "url": "https://www.ertnews.gr/roi-idiseon/ipa-o-maik-gouolts-neos-ekprosopos-tou-leykou-oikou-eno-o-tramp-eksetazei-klimakosi-se-kouva-kai-iran/",
-          "publishedAt": "2027-01-01T20:27:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/mike-waltz-trump-ap26344052684700-scaled.jpg"
+          "title": "CNN: Οι ΗΠΑ χρησιμοποίησαν για πρώτη φορά κατά του Ιράν τη «Μητέρα όλων των βομβών», σύμφωνα με Αμερικανό αξιωματούχο",
+          "url": "https://www.ertnews.gr/eidiseis/cnn-oi-ipa-xrisimopoiisan-gia-proti-fora-kata-tou-iran-ti-mitera-olon-ton-vomvon-symfona-me-amerikano-aksiomatouxo/",
+          "publishedAt": "2027-01-02T01:29:28+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/lockheed-c-130-hercules-768x432-1.jpg"
         },
         {
-          "title": "Υπό έλεγχο πυρκαγιά σε διαμέρισμα στον Πειραιά – Απομακρύνθηκε γυναίκα με αναπνευστικά προβλήματα",
-          "url": "https://www.ertnews.gr/eidiseis/ypo-elegxo-pyrkagia-se-diamerisma-ston-peiraia-apomakrynthike-gynaika-me-anapneystika-provlimata/",
-          "publishedAt": "2027-01-01T20:17:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/08/ekab-arxeio-xania-brady.jpg"
+          "title": "ΗΠΑ: Οι Δημοκρατικοί θα καταθέσουν νομοσχέδιο για τον τερματισμό του πολέμου στο Ιράν",
+          "url": "https://www.ertnews.gr/eidiseis/ipa-oi-dimokratikoi-tha-katathesoun-nomosxedio-gia-ton-termatismo-tou-polemou-sto-iran/",
+          "publishedAt": "2027-01-02T01:11:50+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/ap26351697930452.jpg"
         },
         {
-          "title": "Λάρισα: Νεκρή ηλικιωμένη έπειτα από πυρκαγιά σε διπλοκατοικία στον Πυργετό",
-          "url": "https://www.ertnews.gr/roi-idiseon/larisa-nekri-ilikiomeni-epeita-apo-pyrkagia-se-diplokatoikia-ston-pyrgeto/",
-          "publishedAt": "2027-01-01T20:09:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2025/12/pyro-768x525-1.png"
+          "title": "Axios: Το Ισραήλ επιχείρησε να δολοφονήσει τον Μοτζτάμπα Χαμενεΐ στη Μασχάντ, σύμφωνα με τρεις πηγές",
+          "url": "https://www.ertnews.gr/eidiseis/axios-to-israil-epixeirise-na-dolofonisei-ton-motztampa-xamenei-sti-masxant-symfona-me-treis-piges/",
+          "publishedAt": "2027-01-01T23:41:12+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/xamenei-motz.jpg"
         },
         {
-          "title": "Η Βρετανία αποσύρει τους διπλωμάτες της από την Τεχεράνη υπό τον φόβο νέων αμερικανικών πληγμάτων",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/i-vretania-aposyrei-tous-diplomates-tis-apo-tin-texerani-ypo-ton-fovo-neon-amerikanikon-pligmaton/",
-          "publishedAt": "2027-01-01T20:03:57+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/ap609501881242.jpg"
+          "title": "Τραμπ: Οι ΗΠΑ εξαπέλυσαν πυραυλικές επιθέσεις και πλήγματα με drones κατά του Ιράν",
+          "url": "https://www.ertnews.gr/eidiseis/tramp-oi-ipa-eksapelysan-pyraylikes-epitheseis-kai-pligmata-me-drones-kata-tou-iran/",
+          "publishedAt": "2027-01-01T23:21:40+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/ap26092038303508-scaled-e1798442854636-768x451-1.jpg"
         },
         {
-          "title": "Βενεζουέλα: Η Μαρία Κορίνα Ματσάδο καλεί σε διαδηλώσεις για τη διεξαγωγή εκλογών το 2027",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/venezouela-i-maria-korina-matsado-kalei-se-diadiloseis-gia-ti-dieksagogi-eklogon-to-2027/",
-          "publishedAt": "2027-01-01T19:58:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/06/matsado.jpg"
+          "title": "Ισραήλ: Προληπτικός ο συναγερμός σε όλη τη χώρα, αναφέρει ο ισραηλινός στρατός",
+          "url": "https://www.ertnews.gr/eidiseis/israil-proliptikos-o-synagermos-se-oli-ti-xora-anaferei-o-israilinos-stratos/",
+          "publishedAt": "2027-01-01T23:14:09+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/israel-solidier-guards-flag-768x512-1.jpg"
         },
         {
-          "title": "Σε θέση μάχης η αντιπολίτευση: Τη στρατηγική τους με φόντο τις εκλογές χαράζουν τα κόμματα",
-          "url": "https://www.ertnews.gr/eidiseis/se-thesi-maxis-i-antipoliteysi-ti-stratigiki-tous-me-fonto-tis-ekloges-xarazoun-ta-kommata/",
-          "publishedAt": "2027-01-01T19:44:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/09/vouli-2-768x511-2.jpg"
+          "title": "Ήχησαν σειρήνες στο Ισραήλ μετά τις αναφορές για εκρήξεις σε Τεχεράνη, Μασχάντ και Ισφαχάν",
+          "url": "https://www.ertnews.gr/eidiseis/ixisan-seirines-sto-israil-meta-tis-anafores-gia-ekrikseis-se-texerani-masxant-kai-isfaxan/",
+          "publishedAt": "2027-01-01T23:09:14+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/000-36eq8u2-768x512-1.jpg"
         },
         {
-          "title": "Καιρός: Νοτιάδες και βροχές το Σαββατοκύριακο – Η πρόγνωση από τον Γιώργο Εμμανουήλ",
-          "url": "https://www.ertnews.gr/roi-idiseon/kairos-notiades-kai-vroxes-to-savvatokyriako-i-prognosi-apo-ton-giorgo-emmanouil/",
-          "publishedAt": "2027-01-01T19:30:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/athina-kairos-7221870-scaled.jpg"
+          "title": "Ιράν: Εκρήξεις και στο Ισφαχάν, όπου βρίσκονται σημαντικές πυρηνικές εγκαταστάσεις",
+          "url": "https://www.ertnews.gr/eidiseis/iran-ekrikseis-kai-sto-isfaxan-opou-vriskontai-simantikes-pyrinikes-egkatastaseis/",
+          "publishedAt": "2027-01-01T23:04:57+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/iran4.webp"
         },
         {
-          "title": "The Guardian: Η Ρωσία δεν σημείωσε σχεδόν καμία πρόοδο στο πεδίο της μάχης το 2026",
-          "url": "https://www.ertnews.gr/eidiseis/diethni/the-guardian-i-rosia-den-simeiose-sxedon-kamia-proodo-sto-pedio-tis-maxis-to-2026/",
-          "publishedAt": "2027-01-01T19:14:00+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/ap25232631827733.jpg"
+          "title": "Axios: ΗΠΑ και Ισραήλ εξαπέλυσαν νέες μαζικές επιθέσεις κατά του Ιράν",
+          "url": "https://www.ertnews.gr/eidiseis/axios-ipa-kai-israil-eksapelysan-nees-mazikes-epitheseis-kata-tou-iran/",
+          "publishedAt": "2027-01-01T22:57:08+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/cetcom2-768x512-5-1.jpg"
         },
         {
-          "title": "Τηλεφωνική συνομιλία Τραμπ – Άιζενκοτ με αντικείμενο το Ιράν",
-          "url": "https://www.ertnews.gr/eidiseis/tilefoniki-synomilia-tramp-aizenkot-me-antikeimeno-to-iran/",
-          "publishedAt": "2027-01-01T19:02:50+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/12/trump-eisenkot.png"
+          "title": "LIVE – Συνεχής ενημέρωση: Οι ΗΠΑ και το Ισραήλ βομβαρδίζουν το Ιράν – Εκρήξεις στο Τελ Αβίβ και την Ιερουσαλήμ",
+          "url": "https://www.ertnews.gr/eidiseis/live-synexis-enimerosi-oi-ipa-kai-to-israil-vomvardizoun-to-iran-ekrikseis-sto-tel-aviv-kai-tin-ierousalim/",
+          "publishedAt": "2027-01-01T22:48:59+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/iran-4-1.jpg"
         },
         {
-          "title": "Κως: Σοβαρό τροχαίο με τέσσερις νεαρούς στο Ψαλίδι – Στο Ηράκλειο διακομίστηκε ένας σοβαρά τραυματισμένος",
-          "url": "https://www.ertnews.gr/roi-idiseon/kos-sovaro-troxaio-me-tesseris-nearous-sto-psalidi-sto-irakleio-diakomistike-enas-sovara-traymatismenos/",
-          "publishedAt": "2027-01-01T18:56:20+00:00",
-          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2026/10/asthenoforo.jpg"
+          "title": "Premier League: Ασταμάτητη η Λιντς, 3-1 την Έβερτον και άνοδος στην 4η θέση",
+          "url": "https://www.ertnews.gr/athlitismos/premier-league-astamatiti-i-lints-3-1-tin-everton-kai-anodos-stin-4i-thesi/",
+          "publishedAt": "2027-01-01T22:42:00+00:00",
+          "thumbnail": "https://www.ertnews.gr/wp-content/uploads/2027/01/w01-235847okafor.jpg"
         }
       ],
-      "checkedAt": "2027-01-01T20:34:14.798447+00:00"
+      "checkedAt": "2027-01-02T01:36:54.840358+00:00"
     },
     {
       "id": "olympia",
       "items": [
+        {
+          "title": "Διάγγελμα του ισραηλινού πρωθυπουργού μέσα στη νύχτα για τους βομβαρδισμούς στο Ιράν",
+          "url": "https://www.olympia.gr/1677492/diethni/diaggelma-toy-israilinoy-prothypoyrgoy-mesa-sti-nychta-gia-toys-vomvardismoys-sto-iran/",
+          "publishedAt": "2027-01-02T01:34:43+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Ανελέητοι βομβαρδισμοί στην Τεχεράνη Επιβεβαίωσε ο Τραμπ σφοδρή επίθεση",
+          "url": "https://www.olympia.gr/1677490/diethni/aneleitoi-vomvardismoi-stin-techerani-epivevaiose-o-tramp-sfodri-epithesi/",
+          "publishedAt": "2027-01-02T01:08:23+00:00",
+          "thumbnail": ""
+        },
+        {
+          "title": "Συρία: Βομβαρδισμός της ισραηλινής αεροπορίας σε θέσεις των τρομοκρατών του Τζολάνι",
+          "url": "https://www.olympia.gr/1677487/diethni/syria-vomvardismos-tis-israilinis-aeroporias-se-theseis-ton-tromokraton-toy-tzolani/",
+          "publishedAt": "2027-01-02T00:42:41+00:00",
+          "thumbnail": ""
+        },
         {
           "title": "Η ελιά, η τρίαινα και ο Σταυρός",
           "url": "https://www.olympia.gr/1677476/apopsi/i-elia-i-triaina-kai-o-stayros/",
@@ -226,47 +244,71 @@
           "thumbnail": ""
         },
         {
+          "title": "Στη Ρωσία κάνουν παραστάσεις με θέματα από την ελληνική μυθολογία…",
+          "url": "https://www.olympia.gr/1677485/diethni/sti-rosia-kanoyn-parastaseis-me-themata-apo-tin-elliniki-mythologia/",
+          "publishedAt": "2027-01-01T17:40:02+00:00",
+          "thumbnail": ""
+        },
+        {
           "title": "Σκανδαλο στην Τουρκία με πρώην υπουργό και στενό συνεργάτη του Ερντογαν",
           "url": "https://www.olympia.gr/1677482/diethni/skandalo-stin-toyrkia-me-proin-ypoyrgo-kai-steno-synergati-toy-erntogan/",
-          "publishedAt": "2027-01-01T17:00:37+00:00",
+          "publishedAt": "2027-01-01T17:20:37+00:00",
           "thumbnail": ""
         },
         {
-          "title": "Οι Δρούζοι στη Συρία σήκωσαν σημαία ανεξαρτησίας",
-          "url": "https://www.olympia.gr/1677478/diethni/oi-droyzoi-sti-syria-sikosan-simaia-anexartisias/",
-          "publishedAt": "2027-01-01T16:40:10+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Ο Τραμπ απαγορεύει τα κινεζικά αυτοκίνητα έως το 2042 και βάζει δασμούς στον χαλκό",
-          "url": "https://www.olympia.gr/1677472/diethni/o-tramp-apagoreyei-ta-kinezika-aytokinita-eos-to-2042-kai-vazei-dasmoys-ston-chalko/",
-          "publishedAt": "2027-01-01T16:20:15+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Διπλωματικό θρίλερ με τους S-400: Έφυγαν από την Τουρκία, άγνωστο πού κατέληξαν",
-          "url": "https://www.olympia.gr/1677457/diethni/diplomatiko-thriler-me-toys-s-400-efygan-apo-tin-toyrkia-agnosto-poy-katelixan/",
-          "publishedAt": "2027-01-01T16:00:27+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Είναι ανίκητο το F-35; Το δίδαγμα της άσκησης Red Flag και ο ρόλος των ελληνικών F-16 Viper και Rafale",
-          "url": "https://www.olympia.gr/1677471/amyna/einai-anikito-to-f-35-to-didagma-tis-askisis-red-flag-kai-o-rolos-ton-ellinikon-f-16-viper-kai-rafale/",
-          "publishedAt": "2027-01-01T15:40:33+00:00",
-          "thumbnail": ""
-        },
-        {
-          "title": "Η Άγκυρα επιδιώκει να αξιοποιήσει την αμυντική της βιομηχανία για να ενισχύσει την επιρροή της σε χώρες της Μέσης Ανατολής και της Βόρειας Αφρικής",
-          "url": "https://www.olympia.gr/1677467/diethni/i-agkyra-epidiokei-na-axiopoiisei-tin-amyntiki-tis-viomichania-gia-na-enischysei-tin-epirroi-tis-se-chores-tis-mesis-anatolis-kai-tis-voreias-afrikis/",
-          "publishedAt": "2027-01-01T15:20:19+00:00",
+          "title": "Fred Trump: Ο πατέρας του Ντόναλντ Τραμπ",
+          "url": "https://www.olympia.gr/1677410/diethni/fred-trump-o-pateras-toy-ntonalnt-tramp/",
+          "publishedAt": "2027-01-01T17:00:34+00:00",
           "thumbnail": ""
         }
       ],
-      "checkedAt": "2027-01-01T20:34:15.611876+00:00"
+      "checkedAt": "2027-01-02T01:36:55.407810+00:00"
     },
     {
       "id": "onsports",
       "items": [
+        {
+          "title": "Η Παρί «δένει» με νέα «χρυσά» συμβόλαια Ντεμπελέ και Κβαρατσκέλια",
+          "url": "https://www.onsports.gr/podosfairo/story/882871/i-pari-denei-me-nea-xrysa-symvolaia-dempele-kai-kvaratskelia",
+          "publishedAt": "2027-01-02T00:21:00+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/871bc673-ap26133714549842.jpg?t=ZRjkgOWthqaQzvyzp6l2tw"
+        },
+        {
+          "title": "Βέλγος δημοσιογράφος: «Στην Ελλάδα ο Μπεμπά, αποφασίζει τις επόμενες ώρες»!",
+          "url": "https://www.onsports.gr/podosfairo/superleague/story/882898/velgos-dimosiografos-stin-ellada-o-bempa-apofasizei-tis-epomenes-ores",
+          "publishedAt": "2027-01-01T22:15:00+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/02/79886f43-ha-rh7woaay549.jpg?t=aQ6p5AhCrKliUebsJE8qvQ"
+        },
+        {
+          "title": "Οι Γκόλντεν Στέιτ Ουόριορς αποσύρουν τη φανέλα του Ντρέιμοντ Γκριν",
+          "url": "https://www.onsports.gr/basket/nba/story/882874/oi-golnten-steit-ouoriors-aposyroun-ti-fanela-tou-dreimont-grin",
+          "publishedAt": "2027-01-01T21:52:06+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/1f766e5d-ap26305703001765.jpg?t=qJKD7iQLGIKJJtUmLAVDCA"
+        },
+        {
+          "title": "Τζόουνς: «Το σημαντικό είναι να παραμένουμε ενωμένοι» - Τι είπε για Τεόντοσιτς",
+          "url": "https://www.onsports.gr/basket/euroleague/story/882883/tzoouns-to-simantiko-einai-na-paramenoume-enomenoi-ti-eipe-gia-teontosits",
+          "publishedAt": "2027-01-01T21:20:02+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/f3eef915-5504984.jpg?t=dxxzkJifDRY5ZwEs2b1lfQ"
+        },
+        {
+          "title": "Παναθηναϊκός AKTOR – Ολυμπιακός: Η… σπαζοκεφαλιά με τις εξάδες των ξένων, τα μεγάλα ερωτηματικά",
+          "url": "https://www.onsports.gr/basket/basket-league/story/882893/panathinaikos-aktor-olympiakos-i-spazokefalia-me-tis-eksades-ton-ksenon-ta-megala-erotimatika",
+          "publishedAt": "2027-01-01T20:48:28+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/feda7919-5493094.jpg?t=aQCBei76Po-tnPrHp4iu2A"
+        },
+        {
+          "title": "Το επιβεβαίωσε ο Τζόνι Ντέιβις: «Στην Euroleague με τη Ρεάλ Μαδρίτης»",
+          "url": "https://www.onsports.gr/basket/euroleague/story/882897/to-epivevaiose-o-tzoni-deivis-stin-euroleague-me-ti-real-madritis",
+          "publishedAt": "2027-01-01T20:15:39+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/a54df517-ha3uesfw0aaarjy.jpg?t=72C3G0N_xnOsUMyDvsvvJg"
+        },
+        {
+          "title": "Στο στόχαστρο των Σπερς και Χιτ ο Ντεμάρ ΝτεΡόζαν",
+          "url": "https://www.onsports.gr/basket/nba/story/882880/sto-stoxastro-ton-spers-kai-xit-o-demar-derozan",
+          "publishedAt": "2027-01-01T20:09:32+00:00",
+          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/c968662d-ap26314669637073.jpg?t=Nj5BfZivbF1xq7mC7Bzl_w"
+        },
         {
           "title": "Παναθηναϊκός: «Οριστική συμφωνία με τη Σαρλερουά για τον Μπεμπά»",
           "url": "https://www.onsports.gr/podosfairo/superleague/story/882896/panathinaikos-oristiki-symfonia-me-ti-sarleroua-gia-ton-bempa",
@@ -284,52 +326,10 @@
           "url": "https://www.onsports.gr/basket/euroleague/story/882895/euroleague-se-anodo-kai-oi-dyo-ellinikes-omades-se-sxesi-me-prin-ena-xrono",
           "publishedAt": "2027-01-01T19:03:51+00:00",
           "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/4a23f127-5504555.jpg?t=TKGyD3Hbp6jqCCbkciyh1Q"
-        },
-        {
-          "title": "Με προπόνηση υποδέχθηκε το 2027 ο Άρης - Επέστρεψε ο Χαραλαμπόπουλος",
-          "url": "https://www.onsports.gr/basket/basket-league/story/882877/me-proponisi-ypodexthike-to-2027-o-aris-epestrepse-o-xaralampopoulos",
-          "publishedAt": "2027-01-01T18:35:18+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/9759f4b8-7115895.jpg?t=V-K7lV_QgSbpK_ew7o7UFg"
-        },
-        {
-          "title": "Πρωτοχρονιά στο γυμναστήριο για τον Γκέρσον Γιαμπουσέλε (Photo)",
-          "url": "https://www.onsports.gr/basket/basket-league/story/882894/protoxronia-sto-gymnastirio-gia-ton-gerson-giampousele-photo",
-          "publishedAt": "2027-01-01T18:08:25+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/e491f609-5504542.jpg?t=NhoUipNR9pvzgbsKKTXZ7w"
-        },
-        {
-          "title": "Χίφι: «Ξέρω ότι είμαι πραγματικά καλύτερος από πολλούς παίκτες του NBA»",
-          "url": "https://www.onsports.gr/basket/euroleague/story/882888/xifi-ksero-oti-eimai-pragmatika-kalyteros-apo-polloys-paiktes-tou-nba",
-          "publishedAt": "2027-01-01T18:03:36+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/07/06/9ea9eba0-6399798.jpg?t=hvy3LleZgEb0sL_VPw7KVg"
-        },
-        {
-          "title": "NBA: Ο Ουεμπανιάμα έκλεισε το 2026 στην κορυφή του Top 10 (Video)",
-          "url": "https://www.onsports.gr/basket/nba/video/882885/nba-o-ouempaniama-ekleise-to-2026-stin-koryfi-tou-top-10-video",
-          "publishedAt": "2027-01-01T17:29:37+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/5ca06bcb-ap27001019834569.jpg?t=DKxO-vVHVVb-g0kzWkCaAg"
-        },
-        {
-          "title": "Πένθος στο ποδόσφαιρο: «Έφυγε» από τη ζωή σε ηλικία 24 ετών ο Άρθουρ Σέιλς",
-          "url": "https://www.onsports.gr/podosfairo/story/882892/penthos-sto-podosfairo-efyge-apo-ti-zoi-se-ilikia-24-eton-o-arthour-seils",
-          "publishedAt": "2027-01-01T16:57:26+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/3471ea00-sales.jpg?t=9TdaqALm0OEdBy03U3njMQ"
-        },
-        {
-          "title": "ΑΕΚ: Μετρά αντίστροφα για την επιστροφή του ο Αριάγκα",
-          "url": "https://www.onsports.gr/podosfairo/superleague/story/882891/aek-metra-antistrofa-gia-tin-epistrofi-tou-o-ariagka",
-          "publishedAt": "2027-01-01T16:57:05+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2026/11/23/555885fc-5299947.jpg?t=am56MCvBE5vPcrTbRtvSag"
-        },
-        {
-          "title": "Ολυμπιακός: Σενάριο για Νικολάς Ντομίνγκες - Στο παιχνίδι και η Ρίβερ Πλέιτ",
-          "url": "https://www.onsports.gr/podosfairo/superleague/story/882890/olympiakos-senario-gia-nikolas-domingkes-sto-paixnidi-kai-i-river-pleit",
-          "publishedAt": "2027-01-01T16:25:11+00:00",
-          "thumbnail": "https://cdn.onsmd.gr/img/400/max/90/2027/01/01/c39aad04-ap26084382518139.jpg?t=McJwtMYGDLOzlw7xBjXv4g"
         }
       ],
-      "checkedAt": "2027-01-01T20:34:16.000181+00:00"
+      "checkedAt": "2027-01-02T01:36:55.671186+00:00"
     }
   ],
-  "savedAt": "2027-01-01T20:34:16.000193+00:00"
+  "savedAt": "2027-01-02T01:36:55.671217+00:00"
 }
